@@ -864,6 +864,19 @@ export default function CustomMapWorld({
         });
       }
 
+      // Geser bangku & meja pengunjung Warung ke sebelah kanan (+1.65) agar tas carrier karakter tidak menghalangi layar proyek di HP/desktop!
+      if (
+        name === 'Bangku_Pengunjung' ||
+        name === 'Meja_Pengunjung' ||
+        name.startsWith('Kaki_Bangku_') ||
+        name.startsWith('Kaki_Meja_')
+      ) {
+        if (obj.userData.baseX === undefined) {
+          obj.userData.baseX = obj.position.x;
+        }
+        obj.position.x = obj.userData.baseX + 1.65;
+      }
+
       // Kumpulkan teks ukiran di 6 tenda Pos 1 agar otomatis MENYALA saat karakter mendekat/melewati tenda!
       if (name.startsWith('Ukiran_Tenda_Pos1_')) {
         if (!obj.userData.baseScale) {
@@ -1350,9 +1363,9 @@ export default function CustomMapWorld({
         onTrigger={() => {
           if (hikerPosRef?.current) {
             hikerPosRef.current.autoWalkTo = {
-              x: 10.15,
+              x: 11.65,
               z: -14.61,
-              yaw: Math.PI,
+              yaw: Math.PI + 0.32,
               sitOnArrive: true,
               focusCam: {
                 pos: [10.0, 10.95, -15.2],
