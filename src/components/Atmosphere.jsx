@@ -4,6 +4,7 @@ import { Stars, Environment } from '@react-three/drei';
 import * as THREE from 'three';
 import { getTerrainHeight } from '../utils/terrain';
 import { soundEngine } from '../utils/soundEngine';
+import { assetUrl } from '../utils/assetUrl';
 
 // Preset warna langit, kabut, dan pencahayaan untuk 4 kombinasi (Siang/Malam x Panas/Hujan)
 const MOOD_PRESETS = {
@@ -535,7 +536,7 @@ export default function Atmosphere({ timeOfDay, weather, hikerPosRef }) {
 
       {/* Pencahayaan HDRI Langit Asli (Poly Haven sky_1k.hdr) untuk refleksi & kedalaman PBR nyata */}
       <Environment
-        files="/assets/hdri/sky_1k.hdr"
+        files={assetUrl('/assets/hdri/sky_1k.hdr')}
         environmentIntensity={isNight ? 0.16 : isRainy ? 0.42 : 0.85}
       />
 
