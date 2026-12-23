@@ -1350,9 +1350,9 @@ export default function CustomMapWorld({
         onTrigger={() => {
           if (hikerPosRef?.current) {
             hikerPosRef.current.autoWalkTo = {
-              x: 11.4,
+              x: 10.15,
               z: -14.61,
-              yaw: Math.PI + 0.35,
+              yaw: Math.PI,
               sitOnArrive: true,
               focusCam: {
                 pos: [10.0, 10.95, -15.2],
@@ -1378,8 +1378,8 @@ export default function CustomMapWorld({
               yaw: Math.PI - 0.35,
               sitOnArrive: false,
               focusCam: {
-                pos: [-10.6, 2.44, 64.55],
-                look: [-10.6, 2.38, 62.8],
+                pos: [-11.05, 2.44, 64.85],
+                look: [-11.05, 2.38, 62.8],
               },
             };
           }
