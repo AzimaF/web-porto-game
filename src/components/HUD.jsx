@@ -19,9 +19,12 @@ export default function HUD({
 
   useEffect(() => {
     const checkTouch = () => {
-      const coarse = window.matchMedia && window.matchMedia('(pointer: coarse)').matches;
-      const small = window.innerWidth <= 900;
-      setIsTouchDevice(coarse || small || 'ontouchstart' in window);
+      const isMobileUA = /Android|webOS|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini/i.test(
+        navigator.userAgent || ''
+      );
+      const isCoarseNoHover =
+        window.matchMedia && window.matchMedia('(pointer: coarse) and (hover: none)').matches;
+      setIsTouchDevice(isMobileUA || isCoarseNoHover);
     };
     checkTouch();
     window.addEventListener('resize', checkTouch);
