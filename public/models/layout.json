@@ -1,0 +1,5256 @@
+{
+  "apiunggun_pos_1": {
+    "file": "/models/apiunggun_pos_1.glb",
+    "blender_name": "ApiUnggun_Pos_1",
+    "position": [
+      -26.0,
+      4.8,
+      32.0
+    ],
+    "quaternion": [
+      0.0,
+      0.0,
+      -0.0,
+      1.0
+    ],
+    "rotation_y": 0.0,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "blender_position": [
+      -26.0,
+      -32.0,
+      4.8
+    ],
+    "blender_scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size_kb": 82.1
+  },
+  "apiunggun_pos_2": {
+    "file": "/models/apiunggun_pos_2.glb",
+    "blender_name": "ApiUnggun_Pos_2",
+    "position": [
+      29.0,
+      9.2,
+      -13.5
+    ],
+    "quaternion": [
+      0.0,
+      0.0,
+      -0.0,
+      1.0
+    ],
+    "rotation_y": 0.0,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "blender_position": [
+      29.0,
+      13.5,
+      9.2
+    ],
+    "blender_scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size_kb": 82.1
+  },
+  "aset_awan_biasa": {
+    "file": "/models/aset_awan_biasa.glb",
+    "blender_name": "Aset_Awan_Biasa",
+    "position": [
+      0.0,
+      0.0,
+      -0.0
+    ],
+    "quaternion": [
+      0.0,
+      0.0,
+      -0.0,
+      1.0
+    ],
+    "rotation_y": 0.0,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "blender_position": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "blender_scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size_kb": 136.1
+  },
+  "aset_batu_1": {
+    "file": "/models/aset_batu_1.glb",
+    "blender_name": "Aset_Batu_1",
+    "position": [
+      32.2302,
+      0.963,
+      67.1473
+    ],
+    "quaternion": [
+      0.0,
+      0.0,
+      -0.0,
+      1.0
+    ],
+    "rotation_y": 0.0,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "blender_position": [
+      32.2302,
+      -67.1473,
+      0.963
+    ],
+    "blender_scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size_kb": 3.7
+  },
+  "aset_batu_10": {
+    "file": "/models/aset_batu_10.glb",
+    "blender_name": "Aset_Batu_10",
+    "position": [
+      15.4082,
+      12.5621,
+      -41.166
+    ],
+    "quaternion": [
+      0.0,
+      0.0,
+      -0.0,
+      1.0
+    ],
+    "rotation_y": 0.0,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "blender_position": [
+      15.4082,
+      41.166,
+      12.5621
+    ],
+    "blender_scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size_kb": 3.7
+  },
+  "aset_batu_11": {
+    "file": "/models/aset_batu_11.glb",
+    "blender_name": "Aset_Batu_11",
+    "position": [
+      63.1987,
+      7.7839,
+      10.8985
+    ],
+    "quaternion": [
+      0.0,
+      0.0,
+      -0.0,
+      1.0
+    ],
+    "rotation_y": 0.0,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "blender_position": [
+      63.1987,
+      -10.8985,
+      7.7839
+    ],
+    "blender_scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size_kb": 3.7
+  },
+  "aset_batu_12": {
+    "file": "/models/aset_batu_12.glb",
+    "blender_name": "Aset_Batu_12",
+    "position": [
+      -48.4591,
+      5.5184,
+      23.8791
+    ],
+    "quaternion": [
+      0.0,
+      0.0,
+      -0.0,
+      1.0
+    ],
+    "rotation_y": 0.0,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "blender_position": [
+      -48.4591,
+      -23.8791,
+      5.5184
+    ],
+    "blender_scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size_kb": 3.7
+  },
+  "aset_batu_13": {
+    "file": "/models/aset_batu_13.glb",
+    "blender_name": "Aset_Batu_13",
+    "position": [
+      51.1833,
+      3.6307,
+      51.2636
+    ],
+    "quaternion": [
+      0.0,
+      0.0,
+      -0.0,
+      1.0
+    ],
+    "rotation_y": 0.0,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "blender_position": [
+      51.1833,
+      -51.2636,
+      3.6307
+    ],
+    "blender_scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size_kb": 3.7
+  },
+  "aset_batu_14": {
+    "file": "/models/aset_batu_14.glb",
+    "blender_name": "Aset_Batu_14",
+    "position": [
+      -38.4631,
+      2.8592,
+      51.9885
+    ],
+    "quaternion": [
+      0.0,
+      0.0,
+      -0.0,
+      1.0
+    ],
+    "rotation_y": 0.0,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "blender_position": [
+      -38.4631,
+      -51.9885,
+      2.8592
+    ],
+    "blender_scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size_kb": 3.7
+  },
+  "aset_batu_15": {
+    "file": "/models/aset_batu_15.glb",
+    "blender_name": "Aset_Batu_15",
+    "position": [
+      -18.961,
+      9.0483,
+      -16.8667
+    ],
+    "quaternion": [
+      0.0,
+      0.0,
+      -0.0,
+      1.0
+    ],
+    "rotation_y": 0.0,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "blender_position": [
+      -18.961,
+      16.8667,
+      9.0483
+    ],
+    "blender_scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size_kb": 3.7
+  },
+  "aset_batu_16": {
+    "file": "/models/aset_batu_16.glb",
+    "blender_name": "Aset_Batu_16",
+    "position": [
+      61.5752,
+      11.8817,
+      -44.0891
+    ],
+    "quaternion": [
+      0.0,
+      0.0,
+      -0.0,
+      1.0
+    ],
+    "rotation_y": 0.0,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "blender_position": [
+      61.5752,
+      44.0891,
+      11.8817
+    ],
+    "blender_scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size_kb": 3.7
+  },
+  "aset_batu_17": {
+    "file": "/models/aset_batu_17.glb",
+    "blender_name": "Aset_Batu_17",
+    "position": [
+      8.7428,
+      7.3982,
+      6.7683
+    ],
+    "quaternion": [
+      0.0,
+      0.0,
+      -0.0,
+      1.0
+    ],
+    "rotation_y": 0.0,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "blender_position": [
+      8.7428,
+      -6.7683,
+      7.3982
+    ],
+    "blender_scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size_kb": 3.7
+  },
+  "aset_batu_18": {
+    "file": "/models/aset_batu_18.glb",
+    "blender_name": "Aset_Batu_18",
+    "position": [
+      48.669,
+      8.1978,
+      25.298
+    ],
+    "quaternion": [
+      0.0,
+      0.0,
+      -0.0,
+      1.0
+    ],
+    "rotation_y": 0.0,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "blender_position": [
+      48.669,
+      -25.298,
+      8.1978
+    ],
+    "blender_scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size_kb": 3.7
+  },
+  "aset_batu_19": {
+    "file": "/models/aset_batu_19.glb",
+    "blender_name": "Aset_Batu_19",
+    "position": [
+      44.1272,
+      7.4094,
+      15.5602
+    ],
+    "quaternion": [
+      0.0,
+      0.0,
+      -0.0,
+      1.0
+    ],
+    "rotation_y": 0.0,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "blender_position": [
+      44.1272,
+      -15.5602,
+      7.4094
+    ],
+    "blender_scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size_kb": 3.7
+  },
+  "aset_batu_2": {
+    "file": "/models/aset_batu_2.glb",
+    "blender_name": "Aset_Batu_2",
+    "position": [
+      37.9604,
+      7.4906,
+      6.6693
+    ],
+    "quaternion": [
+      0.0,
+      0.0,
+      -0.0,
+      1.0
+    ],
+    "rotation_y": 0.0,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "blender_position": [
+      37.9604,
+      -6.6693,
+      7.4906
+    ],
+    "blender_scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size_kb": 3.7
+  },
+  "aset_batu_20": {
+    "file": "/models/aset_batu_20.glb",
+    "blender_name": "Aset_Batu_20",
+    "position": [
+      52.5637,
+      8.4971,
+      28.8828
+    ],
+    "quaternion": [
+      0.0,
+      0.0,
+      -0.0,
+      1.0
+    ],
+    "rotation_y": 0.0,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "blender_position": [
+      52.5637,
+      -28.8828,
+      8.4971
+    ],
+    "blender_scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size_kb": 3.7
+  },
+  "aset_batu_21": {
+    "file": "/models/aset_batu_21.glb",
+    "blender_name": "Aset_Batu_21",
+    "position": [
+      2.4806,
+      2.5293,
+      38.3538
+    ],
+    "quaternion": [
+      0.0,
+      0.0,
+      -0.0,
+      1.0
+    ],
+    "rotation_y": 0.0,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "blender_position": [
+      2.4806,
+      -38.3538,
+      2.5293
+    ],
+    "blender_scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size_kb": 3.7
+  },
+  "aset_batu_22": {
+    "file": "/models/aset_batu_22.glb",
+    "blender_name": "Aset_Batu_22",
+    "position": [
+      -3.3986,
+      15.3346,
+      -35.2425
+    ],
+    "quaternion": [
+      0.0,
+      0.0,
+      -0.0,
+      1.0
+    ],
+    "rotation_y": 0.0,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "blender_position": [
+      -3.3986,
+      35.2425,
+      15.3346
+    ],
+    "blender_scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size_kb": 3.7
+  },
+  "aset_batu_23": {
+    "file": "/models/aset_batu_23.glb",
+    "blender_name": "Aset_Batu_23",
+    "position": [
+      -24.7967,
+      5.2492,
+      12.9127
+    ],
+    "quaternion": [
+      0.0,
+      0.0,
+      -0.0,
+      1.0
+    ],
+    "rotation_y": 0.0,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "blender_position": [
+      -24.7967,
+      -12.9127,
+      5.2492
+    ],
+    "blender_scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size_kb": 3.7
+  },
+  "aset_batu_24": {
+    "file": "/models/aset_batu_24.glb",
+    "blender_name": "Aset_Batu_24",
+    "position": [
+      -44.7504,
+      4.7769,
+      28.2203
+    ],
+    "quaternion": [
+      0.0,
+      0.0,
+      -0.0,
+      1.0
+    ],
+    "rotation_y": 0.0,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "blender_position": [
+      -44.7504,
+      -28.2203,
+      4.7769
+    ],
+    "blender_scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size_kb": 3.7
+  },
+  "aset_batu_25": {
+    "file": "/models/aset_batu_25.glb",
+    "blender_name": "Aset_Batu_25",
+    "position": [
+      60.5897,
+      6.6636,
+      2.3401
+    ],
+    "quaternion": [
+      0.0,
+      0.0,
+      -0.0,
+      1.0
+    ],
+    "rotation_y": 0.0,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "blender_position": [
+      60.5897,
+      -2.3401,
+      6.6636
+    ],
+    "blender_scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size_kb": 3.7
+  },
+  "aset_batu_26": {
+    "file": "/models/aset_batu_26.glb",
+    "blender_name": "Aset_Batu_26",
+    "position": [
+      -51.5679,
+      12.4905,
+      -7.7602
+    ],
+    "quaternion": [
+      0.0,
+      0.0,
+      -0.0,
+      1.0
+    ],
+    "rotation_y": 0.0,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "blender_position": [
+      -51.5679,
+      7.7602,
+      12.4905
+    ],
+    "blender_scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size_kb": 3.7
+  },
+  "aset_batu_27": {
+    "file": "/models/aset_batu_27.glb",
+    "blender_name": "Aset_Batu_27",
+    "position": [
+      -41.4039,
+      7.6828,
+      8.1394
+    ],
+    "quaternion": [
+      0.0,
+      0.0,
+      -0.0,
+      1.0
+    ],
+    "rotation_y": 0.0,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "blender_position": [
+      -41.4039,
+      -8.1394,
+      7.6828
+    ],
+    "blender_scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size_kb": 3.7
+  },
+  "aset_batu_28": {
+    "file": "/models/aset_batu_28.glb",
+    "blender_name": "Aset_Batu_28",
+    "position": [
+      -40.4301,
+      6.8727,
+      12.7375
+    ],
+    "quaternion": [
+      0.0,
+      0.0,
+      -0.0,
+      1.0
+    ],
+    "rotation_y": 0.0,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "blender_position": [
+      -40.4301,
+      -12.7375,
+      6.8727
+    ],
+    "blender_scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size_kb": 3.7
+  },
+  "aset_batu_29": {
+    "file": "/models/aset_batu_29.glb",
+    "blender_name": "Aset_Batu_29",
+    "position": [
+      63.9624,
+      2.2751,
+      58.0347
+    ],
+    "quaternion": [
+      0.0,
+      0.0,
+      -0.0,
+      1.0
+    ],
+    "rotation_y": 0.0,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "blender_position": [
+      63.9624,
+      -58.0347,
+      2.2751
+    ],
+    "blender_scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size_kb": 3.7
+  },
+  "aset_batu_3": {
+    "file": "/models/aset_batu_3.glb",
+    "blender_name": "Aset_Batu_3",
+    "position": [
+      -61.4725,
+      10.6056,
+      2.3849
+    ],
+    "quaternion": [
+      0.0,
+      0.0,
+      -0.0,
+      1.0
+    ],
+    "rotation_y": 0.0,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "blender_position": [
+      -61.4725,
+      -2.3849,
+      10.6056
+    ],
+    "blender_scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size_kb": 3.7
+  },
+  "aset_batu_30": {
+    "file": "/models/aset_batu_30.glb",
+    "blender_name": "Aset_Batu_30",
+    "position": [
+      21.5056,
+      4.6358,
+      27.5997
+    ],
+    "quaternion": [
+      0.0,
+      0.0,
+      -0.0,
+      1.0
+    ],
+    "rotation_y": 0.0,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "blender_position": [
+      21.5056,
+      -27.5997,
+      4.6358
+    ],
+    "blender_scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size_kb": 3.7
+  },
+  "aset_batu_31": {
+    "file": "/models/aset_batu_31.glb",
+    "blender_name": "Aset_Batu_31",
+    "position": [
+      -31.7861,
+      6.7329,
+      8.0768
+    ],
+    "quaternion": [
+      0.0,
+      0.0,
+      -0.0,
+      1.0
+    ],
+    "rotation_y": 0.0,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "blender_position": [
+      -31.7861,
+      -8.0768,
+      6.7329
+    ],
+    "blender_scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size_kb": 3.7
+  },
+  "aset_batu_32": {
+    "file": "/models/aset_batu_32.glb",
+    "blender_name": "Aset_Batu_32",
+    "position": [
+      -61.3409,
+      11.6343,
+      -4.242
+    ],
+    "quaternion": [
+      0.0,
+      0.0,
+      -0.0,
+      1.0
+    ],
+    "rotation_y": 0.0,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "blender_position": [
+      -61.3409,
+      4.242,
+      11.6343
+    ],
+    "blender_scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size_kb": 3.7
+  },
+  "aset_batu_33": {
+    "file": "/models/aset_batu_33.glb",
+    "blender_name": "Aset_Batu_33",
+    "position": [
+      51.8586,
+      6.8278,
+      1.523
+    ],
+    "quaternion": [
+      0.0,
+      0.0,
+      -0.0,
+      1.0
+    ],
+    "rotation_y": 0.0,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "blender_position": [
+      51.8586,
+      -1.523,
+      6.8278
+    ],
+    "blender_scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size_kb": 3.7
+  },
+  "aset_batu_34": {
+    "file": "/models/aset_batu_34.glb",
+    "blender_name": "Aset_Batu_34",
+    "position": [
+      21.5722,
+      10.197,
+      -36.0695
+    ],
+    "quaternion": [
+      0.0,
+      0.0,
+      -0.0,
+      1.0
+    ],
+    "rotation_y": 0.0,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "blender_position": [
+      21.5722,
+      36.0695,
+      10.197
+    ],
+    "blender_scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size_kb": 3.7
+  },
+  "aset_batu_35": {
+    "file": "/models/aset_batu_35.glb",
+    "blender_name": "Aset_Batu_35",
+    "position": [
+      -5.1287,
+      9.2095,
+      -15.8609
+    ],
+    "quaternion": [
+      0.0,
+      0.0,
+      -0.0,
+      1.0
+    ],
+    "rotation_y": 0.0,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "blender_position": [
+      -5.1287,
+      15.8609,
+      9.2095
+    ],
+    "blender_scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size_kb": 3.7
+  },
+  "aset_batu_36": {
+    "file": "/models/aset_batu_36.glb",
+    "blender_name": "Aset_Batu_36",
+    "position": [
+      -53.3667,
+      11.8024,
+      -3.1319
+    ],
+    "quaternion": [
+      0.0,
+      0.0,
+      -0.0,
+      1.0
+    ],
+    "rotation_y": 0.0,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "blender_position": [
+      -53.3667,
+      3.1319,
+      11.8024
+    ],
+    "blender_scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size_kb": 3.7
+  },
+  "aset_batu_37": {
+    "file": "/models/aset_batu_37.glb",
+    "blender_name": "Aset_Batu_37",
+    "position": [
+      31.2664,
+      1.7525,
+      57.5887
+    ],
+    "quaternion": [
+      0.0,
+      0.0,
+      -0.0,
+      1.0
+    ],
+    "rotation_y": 0.0,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "blender_position": [
+      31.2664,
+      -57.5887,
+      1.7525
+    ],
+    "blender_scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size_kb": 3.7
+  },
+  "aset_batu_38": {
+    "file": "/models/aset_batu_38.glb",
+    "blender_name": "Aset_Batu_38",
+    "position": [
+      -22.1166,
+      10.2947,
+      -29.3307
+    ],
+    "quaternion": [
+      0.0,
+      0.0,
+      -0.0,
+      1.0
+    ],
+    "rotation_y": 0.0,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "blender_position": [
+      -22.1166,
+      29.3307,
+      10.2947
+    ],
+    "blender_scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size_kb": 3.7
+  },
+  "aset_batu_39": {
+    "file": "/models/aset_batu_39.glb",
+    "blender_name": "Aset_Batu_39",
+    "position": [
+      19.3803,
+      6.8613,
+      7.607
+    ],
+    "quaternion": [
+      0.0,
+      0.0,
+      -0.0,
+      1.0
+    ],
+    "rotation_y": 0.0,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "blender_position": [
+      19.3803,
+      -7.607,
+      6.8613
+    ],
+    "blender_scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size_kb": 3.7
+  },
+  "aset_batu_4": {
+    "file": "/models/aset_batu_4.glb",
+    "blender_name": "Aset_Batu_4",
+    "position": [
+      60.736,
+      8.4598,
+      -15.4853
+    ],
+    "quaternion": [
+      0.0,
+      0.0,
+      -0.0,
+      1.0
+    ],
+    "rotation_y": 0.0,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "blender_position": [
+      60.736,
+      15.4853,
+      8.4598
+    ],
+    "blender_scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size_kb": 3.7
+  },
+  "aset_batu_40": {
+    "file": "/models/aset_batu_40.glb",
+    "blender_name": "Aset_Batu_40",
+    "position": [
+      53.5422,
+      12.6525,
+      -47.9603
+    ],
+    "quaternion": [
+      0.0,
+      0.0,
+      -0.0,
+      1.0
+    ],
+    "rotation_y": 0.0,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "blender_position": [
+      53.5422,
+      47.9603,
+      12.6525
+    ],
+    "blender_scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size_kb": 3.7
+  },
+  "aset_batu_41": {
+    "file": "/models/aset_batu_41.glb",
+    "blender_name": "Aset_Batu_41",
+    "position": [
+      -38.5122,
+      7.03,
+      10.6228
+    ],
+    "quaternion": [
+      0.0,
+      0.0,
+      -0.0,
+      1.0
+    ],
+    "rotation_y": 0.0,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "blender_position": [
+      -38.5122,
+      -10.6228,
+      7.03
+    ],
+    "blender_scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size_kb": 3.7
+  },
+  "aset_batu_42": {
+    "file": "/models/aset_batu_42.glb",
+    "blender_name": "Aset_Batu_42",
+    "position": [
+      57.4075,
+      6.9994,
+      7.6501
+    ],
+    "quaternion": [
+      0.0,
+      0.0,
+      -0.0,
+      1.0
+    ],
+    "rotation_y": 0.0,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "blender_position": [
+      57.4075,
+      -7.6501,
+      6.9994
+    ],
+    "blender_scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size_kb": 3.7
+  },
+  "aset_batu_43": {
+    "file": "/models/aset_batu_43.glb",
+    "blender_name": "Aset_Batu_43",
+    "position": [
+      12.7637,
+      4.6356,
+      22.369
+    ],
+    "quaternion": [
+      0.0,
+      0.0,
+      -0.0,
+      1.0
+    ],
+    "rotation_y": 0.0,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "blender_position": [
+      12.7637,
+      -22.369,
+      4.6356
+    ],
+    "blender_scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size_kb": 3.7
+  },
+  "aset_batu_44": {
+    "file": "/models/aset_batu_44.glb",
+    "blender_name": "Aset_Batu_44",
+    "position": [
+      -38.566,
+      0.9505,
+      66.1071
+    ],
+    "quaternion": [
+      0.0,
+      0.0,
+      -0.0,
+      1.0
+    ],
+    "rotation_y": 0.0,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "blender_position": [
+      -38.566,
+      -66.1071,
+      0.9505
+    ],
+    "blender_scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size_kb": 3.7
+  },
+  "aset_batu_5": {
+    "file": "/models/aset_batu_5.glb",
+    "blender_name": "Aset_Batu_5",
+    "position": [
+      54.2158,
+      10.5242,
+      -31.4814
+    ],
+    "quaternion": [
+      0.0,
+      0.0,
+      -0.0,
+      1.0
+    ],
+    "rotation_y": 0.0,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "blender_position": [
+      54.2158,
+      31.4814,
+      10.5242
+    ],
+    "blender_scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size_kb": 3.7
+  },
+  "aset_batu_6": {
+    "file": "/models/aset_batu_6.glb",
+    "blender_name": "Aset_Batu_6",
+    "position": [
+      -14.8287,
+      9.7898,
+      -23.9659
+    ],
+    "quaternion": [
+      0.0,
+      0.0,
+      -0.0,
+      1.0
+    ],
+    "rotation_y": 0.0,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "blender_position": [
+      -14.8287,
+      23.9659,
+      9.7898
+    ],
+    "blender_scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size_kb": 3.7
+  },
+  "aset_batu_7": {
+    "file": "/models/aset_batu_7.glb",
+    "blender_name": "Aset_Batu_7",
+    "position": [
+      49.1807,
+      10.0213,
+      -29.0886
+    ],
+    "quaternion": [
+      0.0,
+      0.0,
+      -0.0,
+      1.0
+    ],
+    "rotation_y": 0.0,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "blender_position": [
+      49.1807,
+      29.0886,
+      10.0213
+    ],
+    "blender_scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size_kb": 3.7
+  },
+  "aset_batu_8": {
+    "file": "/models/aset_batu_8.glb",
+    "blender_name": "Aset_Batu_8",
+    "position": [
+      61.1746,
+      3.088,
+      53.2343
+    ],
+    "quaternion": [
+      0.0,
+      0.0,
+      -0.0,
+      1.0
+    ],
+    "rotation_y": 0.0,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "blender_position": [
+      61.1746,
+      -53.2343,
+      3.088
+    ],
+    "blender_scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size_kb": 3.6
+  },
+  "aset_batu_9": {
+    "file": "/models/aset_batu_9.glb",
+    "blender_name": "Aset_Batu_9",
+    "position": [
+      -32.6635,
+      11.4602,
+      -28.9057
+    ],
+    "quaternion": [
+      0.0,
+      0.0,
+      -0.0,
+      1.0
+    ],
+    "rotation_y": 0.0,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "blender_position": [
+      -32.6635,
+      28.9057,
+      11.4602
+    ],
+    "blender_scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size_kb": 3.7
+  },
+  "aset_cemara_1": {
+    "file": "/models/aset_cemara_1.glb",
+    "blender_name": "Aset_Cemara_1",
+    "position": [
+      -59.6993,
+      11.8806,
+      -8.1155
+    ],
+    "quaternion": [
+      0.0,
+      0.805235,
+      -0.0,
+      0.592955
+    ],
+    "rotation_y": 1.872145,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "blender_position": [
+      -59.6993,
+      8.1155,
+      11.8806
+    ],
+    "blender_scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size_kb": 20.0
+  },
+  "aset_cemara_10": {
+    "file": "/models/aset_cemara_10.glb",
+    "blender_name": "Aset_Cemara_10",
+    "position": [
+      27.3766,
+      8.4228,
+      2.6747
+    ],
+    "quaternion": [
+      -0.0,
+      -0.982666,
+      0.0,
+      0.185384
+    ],
+    "rotation_y": -2.768668,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "blender_position": [
+      27.3766,
+      -2.6747,
+      8.4228
+    ],
+    "blender_scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size_kb": 20.0
+  },
+  "aset_cemara_13": {
+    "file": "/models/aset_cemara_13.glb",
+    "blender_name": "Aset_Cemara_13",
+    "position": [
+      -52.888,
+      1.1543,
+      49.8213
+    ],
+    "quaternion": [
+      0.0,
+      0.719338,
+      -0.0,
+      0.694661
+    ],
+    "rotation_y": 1.605697,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "blender_position": [
+      -52.888,
+      -49.8213,
+      1.1543
+    ],
+    "blender_scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size_kb": 20.0
+  },
+  "aset_cemara_16": {
+    "file": "/models/aset_cemara_16.glb",
+    "blender_name": "Aset_Cemara_16",
+    "position": [
+      -33.4863,
+      7.2856,
+      3.4351
+    ],
+    "quaternion": [
+      0.0,
+      0.81745,
+      -0.0,
+      0.576
+    ],
+    "rotation_y": 1.913939,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "blender_position": [
+      -33.4863,
+      -3.4351,
+      7.2856
+    ],
+    "blender_scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size_kb": 20.0
+  },
+  "aset_cemara_19": {
+    "file": "/models/aset_cemara_19.glb",
+    "blender_name": "Aset_Cemara_19",
+    "position": [
+      8.3268,
+      2.699,
+      33.9234
+    ],
+    "quaternion": [
+      0.0,
+      0.376804,
+      -0.0,
+      0.926293
+    ],
+    "rotation_y": 0.772687,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "blender_position": [
+      8.3268,
+      -33.9234,
+      2.699
+    ],
+    "blender_scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size_kb": 20.0
+  },
+  "aset_cemara_22": {
+    "file": "/models/aset_cemara_22.glb",
+    "blender_name": "Aset_Cemara_22",
+    "position": [
+      -61.9149,
+      10.2037,
+      -29.8501
+    ],
+    "quaternion": [
+      -0.0,
+      -0.857129,
+      0.0,
+      0.515102
+    ],
+    "rotation_y": -2.05934,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "blender_position": [
+      -61.9149,
+      29.8501,
+      10.2037
+    ],
+    "blender_scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size_kb": 20.0
+  },
+  "aset_cemara_25": {
+    "file": "/models/aset_cemara_25.glb",
+    "blender_name": "Aset_Cemara_25",
+    "position": [
+      -57.3724,
+      0.6164,
+      54.6104
+    ],
+    "quaternion": [
+      0.0,
+      0.728161,
+      -0.0,
+      0.685407
+    ],
+    "rotation_y": 1.631269,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "blender_position": [
+      -57.3724,
+      -54.6104,
+      0.6164
+    ],
+    "blender_scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size_kb": 20.0
+  },
+  "aset_cemara_28": {
+    "file": "/models/aset_cemara_28.glb",
+    "blender_name": "Aset_Cemara_28",
+    "position": [
+      9.4802,
+      0.0,
+      66.9554
+    ],
+    "quaternion": [
+      0.0,
+      -0.06876,
+      -0.0,
+      0.997633
+    ],
+    "rotation_y": -0.137629,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "blender_position": [
+      9.4802,
+      -66.9554,
+      0.0
+    ],
+    "blender_scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size_kb": 20.0
+  },
+  "aset_cemara_31": {
+    "file": "/models/aset_cemara_31.glb",
+    "blender_name": "Aset_Cemara_31",
+    "position": [
+      55.3233,
+      7.9166,
+      16.9698
+    ],
+    "quaternion": [
+      -0.0,
+      -0.922448,
+      0.0,
+      0.386121
+    ],
+    "rotation_y": -2.348747,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "blender_position": [
+      55.3233,
+      -16.9698,
+      7.9166
+    ],
+    "blender_scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size_kb": 20.0
+  },
+  "aset_cemara_34": {
+    "file": "/models/aset_cemara_34.glb",
+    "blender_name": "Aset_Cemara_34",
+    "position": [
+      -24.86,
+      4.5455,
+      17.6982
+    ],
+    "quaternion": [
+      0.0,
+      -0.697325,
+      -0.0,
+      0.716755
+    ],
+    "rotation_y": -1.543316,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "blender_position": [
+      -24.86,
+      -17.6982,
+      4.5455
+    ],
+    "blender_scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size_kb": 20.0
+  },
+  "aset_cemara_37": {
+    "file": "/models/aset_cemara_37.glb",
+    "blender_name": "Aset_Cemara_37",
+    "position": [
+      -44.579,
+      6.2839,
+      15.4837
+    ],
+    "quaternion": [
+      0.0,
+      0.132163,
+      -0.0,
+      0.991228
+    ],
+    "rotation_y": 0.265101,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "blender_position": [
+      -44.579,
+      -15.4837,
+      6.2839
+    ],
+    "blender_scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size_kb": 20.0
+  },
+  "aset_cemara_4": {
+    "file": "/models/aset_cemara_4.glb",
+    "blender_name": "Aset_Cemara_4",
+    "position": [
+      -7.1063,
+      4.4589,
+      25.6847
+    ],
+    "quaternion": [
+      -0.0,
+      -0.961822,
+      0.0,
+      0.273676
+    ],
+    "rotation_y": -2.587168,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "blender_position": [
+      -7.1063,
+      -25.6847,
+      4.4589
+    ],
+    "blender_scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size_kb": 20.0
+  },
+  "aset_cemara_40": {
+    "file": "/models/aset_cemara_40.glb",
+    "blender_name": "Aset_Cemara_40",
+    "position": [
+      54.2057,
+      0.3703,
+      67.4808
+    ],
+    "quaternion": [
+      0.0,
+      0.928525,
+      -0.0,
+      0.371269
+    ],
+    "rotation_y": 2.380842,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "blender_position": [
+      54.2057,
+      -67.4808,
+      0.3703
+    ],
+    "blender_scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size_kb": 20.0
+  },
+  "aset_cemara_43": {
+    "file": "/models/aset_cemara_43.glb",
+    "blender_name": "Aset_Cemara_43",
+    "position": [
+      39.0208,
+      10.5941,
+      -34.7422
+    ],
+    "quaternion": [
+      0.0,
+      -0.09916,
+      -0.0,
+      0.995071
+    ],
+    "rotation_y": -0.198647,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "blender_position": [
+      39.0208,
+      34.7422,
+      10.5941
+    ],
+    "blender_scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size_kb": 20.0
+  },
+  "aset_cemara_46": {
+    "file": "/models/aset_cemara_46.glb",
+    "blender_name": "Aset_Cemara_46",
+    "position": [
+      57.4859,
+      8.4328,
+      25.1071
+    ],
+    "quaternion": [
+      0.0,
+      0.409596,
+      -0.0,
+      0.912267
+    ],
+    "rotation_y": 0.844022,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "blender_position": [
+      57.4859,
+      -25.1071,
+      8.4328
+    ],
+    "blender_scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size_kb": 20.0
+  },
+  "aset_cemara_49": {
+    "file": "/models/aset_cemara_49.glb",
+    "blender_name": "Aset_Cemara_49",
+    "position": [
+      27.1448,
+      11.766,
+      -49.7595
+    ],
+    "quaternion": [
+      0.0,
+      -0.701793,
+      -0.0,
+      0.712381
+    ],
+    "rotation_y": -1.555821,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "blender_position": [
+      27.1448,
+      49.7595,
+      11.766
+    ],
+    "blender_scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size_kb": 20.0
+  },
+  "aset_cemara_52": {
+    "file": "/models/aset_cemara_52.glb",
+    "blender_name": "Aset_Cemara_52",
+    "position": [
+      10.2311,
+      0.61,
+      54.5985
+    ],
+    "quaternion": [
+      0.0,
+      0.03041,
+      -0.0,
+      0.999538
+    ],
+    "rotation_y": 0.060828,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "blender_position": [
+      10.2311,
+      -54.5985,
+      0.61
+    ],
+    "blender_scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size_kb": 20.0
+  },
+  "aset_cemara_55": {
+    "file": "/models/aset_cemara_55.glb",
+    "blender_name": "Aset_Cemara_55",
+    "position": [
+      -56.8272,
+      10.6353,
+      -45.5593
+    ],
+    "quaternion": [
+      0.0,
+      0.668444,
+      -0.0,
+      0.743762
+    ],
+    "rotation_y": 1.46423,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "blender_position": [
+      -56.8272,
+      45.5593,
+      10.6353
+    ],
+    "blender_scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size_kb": 20.0
+  },
+  "aset_cemara_58": {
+    "file": "/models/aset_cemara_58.glb",
+    "blender_name": "Aset_Cemara_58",
+    "position": [
+      50.0596,
+      7.3577,
+      14.7755
+    ],
+    "quaternion": [
+      -0.0,
+      -0.734769,
+      0.0,
+      0.678318
+    ],
+    "rotation_y": -1.650651,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "blender_position": [
+      50.0596,
+      -14.7755,
+      7.3577
+    ],
+    "blender_scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size_kb": 20.0
+  },
+  "aset_cemara_61": {
+    "file": "/models/aset_cemara_61.glb",
+    "blender_name": "Aset_Cemara_61",
+    "position": [
+      32.9652,
+      5.6897,
+      24.2613
+    ],
+    "quaternion": [
+      0.0,
+      -0.437757,
+      -0.0,
+      0.899094
+    ],
+    "rotation_y": -0.906204,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "blender_position": [
+      32.9652,
+      -24.2613,
+      5.6897
+    ],
+    "blender_scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size_kb": 20.0
+  },
+  "aset_cemara_64": {
+    "file": "/models/aset_cemara_64.glb",
+    "blender_name": "Aset_Cemara_64",
+    "position": [
+      25.97,
+      9.0561,
+      -30.3801
+    ],
+    "quaternion": [
+      -0.0,
+      -0.903469,
+      0.0,
+      0.428654
+    ],
+    "rotation_y": -2.255587,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "blender_position": [
+      25.97,
+      30.3801,
+      9.0561
+    ],
+    "blender_scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size_kb": 20.0
+  },
+  "aset_cemara_67": {
+    "file": "/models/aset_cemara_67.glb",
+    "blender_name": "Aset_Cemara_67",
+    "position": [
+      -12.9176,
+      4.3448,
+      32.0512
+    ],
+    "quaternion": [
+      0.0,
+      0.991625,
+      -0.0,
+      0.129148
+    ],
+    "rotation_y": 2.882574,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "blender_position": [
+      -12.9176,
+      -32.0512,
+      4.3448
+    ],
+    "blender_scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size_kb": 20.0
+  },
+  "aset_cemara_7": {
+    "file": "/models/aset_cemara_7.glb",
+    "blender_name": "Aset_Cemara_7",
+    "position": [
+      -16.9663,
+      16.8486,
+      -48.9224
+    ],
+    "quaternion": [
+      0.0,
+      0.999023,
+      -0.0,
+      0.044202
+    ],
+    "rotation_y": 3.05316,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "blender_position": [
+      -16.9663,
+      48.9224,
+      16.8486
+    ],
+    "blender_scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size_kb": 20.0
+  },
+  "aset_cemara_70": {
+    "file": "/models/aset_cemara_70.glb",
+    "blender_name": "Aset_Cemara_70",
+    "position": [
+      -25.232,
+      8.87,
+      -18.5496
+    ],
+    "quaternion": [
+      -0.0,
+      -0.930047,
+      0.0,
+      0.367442
+    ],
+    "rotation_y": -2.389079,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "blender_position": [
+      -25.232,
+      18.5496,
+      8.87
+    ],
+    "blender_scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size_kb": 20.0
+  },
+  "aset_cemara_73": {
+    "file": "/models/aset_cemara_73.glb",
+    "blender_name": "Aset_Cemara_73",
+    "position": [
+      -65.2024,
+      10.081,
+      -34.384
+    ],
+    "quaternion": [
+      0.0,
+      0.568473,
+      -0.0,
+      0.822702
+    ],
+    "rotation_y": 1.209296,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "blender_position": [
+      -65.2024,
+      34.384,
+      10.081
+    ],
+    "blender_scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size_kb": 20.0
+  },
+  "aset_cemara_76": {
+    "file": "/models/aset_cemara_76.glb",
+    "blender_name": "Aset_Cemara_76",
+    "position": [
+      46.7336,
+      8.9014,
+      -21.063
+    ],
+    "quaternion": [
+      -0.0,
+      -0.955624,
+      0.0,
+      0.294591
+    ],
+    "rotation_y": -2.543538,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "blender_position": [
+      46.7336,
+      21.063,
+      8.9014
+    ],
+    "blender_scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size_kb": 20.0
+  },
+  "aset_cemara_79": {
+    "file": "/models/aset_cemara_79.glb",
+    "blender_name": "Aset_Cemara_79",
+    "position": [
+      29.3364,
+      6.6513,
+      8.847
+    ],
+    "quaternion": [
+      -0.0,
+      -0.829739,
+      0.0,
+      0.558152
+    ],
+    "rotation_y": -1.957279,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "blender_position": [
+      29.3364,
+      -8.847,
+      6.6513
+    ],
+    "blender_scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size_kb": 20.0
+  },
+  "aset_cemara_82": {
+    "file": "/models/aset_cemara_82.glb",
+    "blender_name": "Aset_Cemara_82",
+    "position": [
+      64.2874,
+      9.8633,
+      -27.9667
+    ],
+    "quaternion": [
+      0.0,
+      0.217657,
+      -0.0,
+      0.976025
+    ],
+    "rotation_y": 0.438827,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "blender_position": [
+      64.2874,
+      27.9667,
+      9.8633
+    ],
+    "blender_scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size_kb": 20.0
+  },
+  "aset_kiara_11": {
+    "file": "/models/aset_kiara_11.glb",
+    "blender_name": "Aset_Kiara_11",
+    "position": [
+      -40.5997,
+      9.581,
+      -4.2445
+    ],
+    "quaternion": [
+      0.0,
+      0.165347,
+      -0.0,
+      0.986235
+    ],
+    "rotation_y": 0.33222,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "blender_position": [
+      -40.5997,
+      4.2445,
+      9.581
+    ],
+    "blender_scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size_kb": 78.1
+  },
+  "aset_kiara_14": {
+    "file": "/models/aset_kiara_14.glb",
+    "blender_name": "Aset_Kiara_14",
+    "position": [
+      -54.169,
+      3.3869,
+      33.1847
+    ],
+    "quaternion": [
+      0.0,
+      0.506852,
+      -0.0,
+      0.862033
+    ],
+    "rotation_y": 1.063059,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "blender_position": [
+      -54.169,
+      -33.1847,
+      3.3869
+    ],
+    "blender_scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size_kb": 78.1
+  },
+  "aset_kiara_17": {
+    "file": "/models/aset_kiara_17.glb",
+    "blender_name": "Aset_Kiara_17",
+    "position": [
+      -12.3095,
+      1.1654,
+      59.931
+    ],
+    "quaternion": [
+      0.0,
+      0.596537,
+      -0.0,
+      0.802586
+    ],
+    "rotation_y": 1.278358,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "blender_position": [
+      -12.3095,
+      -59.931,
+      1.1654
+    ],
+    "blender_scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size_kb": 78.1
+  },
+  "aset_kiara_2": {
+    "file": "/models/aset_kiara_2.glb",
+    "blender_name": "Aset_Kiara_2",
+    "position": [
+      31.2653,
+      6.4855,
+      15.6223
+    ],
+    "quaternion": [
+      0.0,
+      -0.574009,
+      -0.0,
+      0.818849
+    ],
+    "rotation_y": -1.222786,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "blender_position": [
+      31.2653,
+      -15.6223,
+      6.4855
+    ],
+    "blender_scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size_kb": 78.1
+  },
+  "aset_kiara_20": {
+    "file": "/models/aset_kiara_20.glb",
+    "blender_name": "Aset_Kiara_20",
+    "position": [
+      -47.5662,
+      9.0811,
+      3.2225
+    ],
+    "quaternion": [
+      0.0,
+      0.977243,
+      -0.0,
+      0.212122
+    ],
+    "rotation_y": 2.7141,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "blender_position": [
+      -47.5662,
+      -3.2225,
+      9.0811
+    ],
+    "blender_scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size_kb": 78.1
+  },
+  "aset_kiara_23": {
+    "file": "/models/aset_kiara_23.glb",
+    "blender_name": "Aset_Kiara_23",
+    "position": [
+      26.008,
+      0.4725,
+      68.9882
+    ],
+    "quaternion": [
+      0.0,
+      -0.198947,
+      -0.0,
+      0.98001
+    ],
+    "rotation_y": -0.400566,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "blender_position": [
+      26.008,
+      -68.9882,
+      0.4725
+    ],
+    "blender_scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size_kb": 78.1
+  },
+  "aset_kiara_26": {
+    "file": "/models/aset_kiara_26.glb",
+    "blender_name": "Aset_Kiara_26",
+    "position": [
+      9.2272,
+      1.8879,
+      42.6442
+    ],
+    "quaternion": [
+      0.0,
+      -0.631955,
+      -0.0,
+      0.775005
+    ],
+    "rotation_y": -1.368147,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "blender_position": [
+      9.2272,
+      -42.6442,
+      1.8879
+    ],
+    "blender_scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size_kb": 78.1
+  },
+  "aset_kiara_29": {
+    "file": "/models/aset_kiara_29.glb",
+    "blender_name": "Aset_Kiara_29",
+    "position": [
+      -44.2884,
+      3.772,
+      32.7033
+    ],
+    "quaternion": [
+      0.0,
+      0.299219,
+      -0.0,
+      0.954185
+    ],
+    "rotation_y": 0.607748,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "blender_position": [
+      -44.2884,
+      -32.7033,
+      3.772
+    ],
+    "blender_scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size_kb": 78.1
+  },
+  "aset_kiara_32": {
+    "file": "/models/aset_kiara_32.glb",
+    "blender_name": "Aset_Kiara_32",
+    "position": [
+      33.2592,
+      3.0924,
+      42.0266
+    ],
+    "quaternion": [
+      -0.0,
+      -0.876724,
+      0.0,
+      0.480994
+    ],
+    "rotation_y": -2.138017,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "blender_position": [
+      33.2592,
+      -42.0266,
+      3.0924
+    ],
+    "blender_scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size_kb": 78.1
+  },
+  "aset_kiara_35": {
+    "file": "/models/aset_kiara_35.glb",
+    "blender_name": "Aset_Kiara_35",
+    "position": [
+      -24.9232,
+      11.3291,
+      -36.2266
+    ],
+    "quaternion": [
+      0.0,
+      0.446723,
+      -0.0,
+      0.894672
+    ],
+    "rotation_y": 0.926199,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "blender_position": [
+      -24.9232,
+      36.2266,
+      11.3291
+    ],
+    "blender_scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size_kb": 78.1
+  },
+  "aset_kiara_38": {
+    "file": "/models/aset_kiara_38.glb",
+    "blender_name": "Aset_Kiara_38",
+    "position": [
+      -37.0384,
+      0.0,
+      69.5564
+    ],
+    "quaternion": [
+      0.0,
+      0.661957,
+      -0.0,
+      0.749542
+    ],
+    "rotation_y": 1.446854,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "blender_position": [
+      -37.0384,
+      -69.5564,
+      0.0
+    ],
+    "blender_scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size_kb": 78.1
+  },
+  "aset_kiara_41": {
+    "file": "/models/aset_kiara_41.glb",
+    "blender_name": "Aset_Kiara_41",
+    "position": [
+      37.9387,
+      1.9615,
+      56.6837
+    ],
+    "quaternion": [
+      0.0,
+      0.81828,
+      -0.0,
+      0.574819
+    ],
+    "rotation_y": 1.916826,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "blender_position": [
+      37.9387,
+      -56.6837,
+      1.9615
+    ],
+    "blender_scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size_kb": 78.1
+  },
+  "aset_kiara_44": {
+    "file": "/models/aset_kiara_44.glb",
+    "blender_name": "Aset_Kiara_44",
+    "position": [
+      50.9301,
+      4.8602,
+      44.8915
+    ],
+    "quaternion": [
+      0.0,
+      0.995757,
+      -0.0,
+      0.092021
+    ],
+    "rotation_y": 2.95729,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "blender_position": [
+      50.9301,
+      -44.8915,
+      4.8602
+    ],
+    "blender_scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size_kb": 78.1
+  },
+  "aset_kiara_47": {
+    "file": "/models/aset_kiara_47.glb",
+    "blender_name": "Aset_Kiara_47",
+    "position": [
+      -54.9083,
+      5.9561,
+      16.6594
+    ],
+    "quaternion": [
+      -0.0,
+      -0.965413,
+      0.0,
+      0.260727
+    ],
+    "rotation_y": -2.614043,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "blender_position": [
+      -54.9083,
+      -16.6594,
+      5.9561
+    ],
+    "blender_scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size_kb": 78.1
+  },
+  "aset_kiara_5": {
+    "file": "/models/aset_kiara_5.glb",
+    "blender_name": "Aset_Kiara_5",
+    "position": [
+      2.5007,
+      4.3429,
+      22.6261
+    ],
+    "quaternion": [
+      0.0,
+      0.999993,
+      -0.0,
+      0.003684
+    ],
+    "rotation_y": 3.134224,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "blender_position": [
+      2.5007,
+      -22.6261,
+      4.3429
+    ],
+    "blender_scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size_kb": 78.1
+  },
+  "aset_kiara_50": {
+    "file": "/models/aset_kiara_50.glb",
+    "blender_name": "Aset_Kiara_50",
+    "position": [
+      31.6564,
+      10.3614,
+      -39.4859
+    ],
+    "quaternion": [
+      0.0,
+      0.808045,
+      -0.0,
+      0.589121
+    ],
+    "rotation_y": 1.881652,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "blender_position": [
+      31.6564,
+      39.4859,
+      10.3614
+    ],
+    "blender_scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size_kb": 78.1
+  },
+  "aset_kiara_53": {
+    "file": "/models/aset_kiara_53.glb",
+    "blender_name": "Aset_Kiara_53",
+    "position": [
+      -10.6726,
+      8.087,
+      -12.2915
+    ],
+    "quaternion": [
+      0.0,
+      -0.640702,
+      -0.0,
+      0.76779
+    ],
+    "rotation_y": -1.390825,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "blender_position": [
+      -10.6726,
+      12.2915,
+      8.087
+    ],
+    "blender_scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size_kb": 78.1
+  },
+  "aset_kiara_56": {
+    "file": "/models/aset_kiara_56.glb",
+    "blender_name": "Aset_Kiara_56",
+    "position": [
+      2.4462,
+      1.5608,
+      49.3809
+    ],
+    "quaternion": [
+      0.0,
+      0.961045,
+      -0.0,
+      0.276392
+    ],
+    "rotation_y": 2.581517,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "blender_position": [
+      2.4462,
+      -49.3809,
+      1.5608
+    ],
+    "blender_scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size_kb": 78.1
+  },
+  "aset_kiara_59": {
+    "file": "/models/aset_kiara_59.glb",
+    "blender_name": "Aset_Kiara_59",
+    "position": [
+      -33.1142,
+      11.8573,
+      -37.9958
+    ],
+    "quaternion": [
+      0.0,
+      0.991236,
+      -0.0,
+      0.1321
+    ],
+    "rotation_y": 2.876619,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "blender_position": [
+      -33.1142,
+      37.9958,
+      11.8573
+    ],
+    "blender_scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size_kb": 78.1
+  },
+  "aset_kiara_62": {
+    "file": "/models/aset_kiara_62.glb",
+    "blender_name": "Aset_Kiara_62",
+    "position": [
+      -13.639,
+      0.2997,
+      68.7115
+    ],
+    "quaternion": [
+      0.0,
+      -0.257391,
+      -0.0,
+      0.966307
+    ],
+    "rotation_y": -0.520644,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "blender_position": [
+      -13.639,
+      -68.7115,
+      0.2997
+    ],
+    "blender_scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size_kb": 78.1
+  },
+  "aset_kiara_65": {
+    "file": "/models/aset_kiara_65.glb",
+    "blender_name": "Aset_Kiara_65",
+    "position": [
+      -25.3012,
+      0.5613,
+      63.7102
+    ],
+    "quaternion": [
+      0.0,
+      -0.655614,
+      -0.0,
+      0.755096
+    ],
+    "rotation_y": -1.429992,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "blender_position": [
+      -25.3012,
+      -63.7102,
+      0.5613
+    ],
+    "blender_scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size_kb": 78.1
+  },
+  "aset_kiara_68": {
+    "file": "/models/aset_kiara_68.glb",
+    "blender_name": "Aset_Kiara_68",
+    "position": [
+      -26.1975,
+      7.1597,
+      -1.8643
+    ],
+    "quaternion": [
+      0.0,
+      0.314431,
+      -0.0,
+      0.94928
+    ],
+    "rotation_y": 0.639714,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "blender_position": [
+      -26.1975,
+      1.8643,
+      7.1597
+    ],
+    "blender_scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size_kb": 78.1
+  },
+  "aset_kiara_71": {
+    "file": "/models/aset_kiara_71.glb",
+    "blender_name": "Aset_Kiara_71",
+    "position": [
+      -58.0902,
+      4.176,
+      25.0572
+    ],
+    "quaternion": [
+      0.0,
+      0.45866,
+      -0.0,
+      0.888612
+    ],
+    "rotation_y": 0.952975,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "blender_position": [
+      -58.0902,
+      -25.0572,
+      4.176
+    ],
+    "blender_scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size_kb": 78.1
+  },
+  "aset_kiara_74": {
+    "file": "/models/aset_kiara_74.glb",
+    "blender_name": "Aset_Kiara_74",
+    "position": [
+      17.7364,
+      0.4579,
+      53.0162
+    ],
+    "quaternion": [
+      0.0,
+      0.284295,
+      -0.0,
+      0.958737
+    ],
+    "rotation_y": 0.576541,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "blender_position": [
+      17.7364,
+      -53.0162,
+      0.4579
+    ],
+    "blender_scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size_kb": 78.1
+  },
+  "aset_kiara_77": {
+    "file": "/models/aset_kiara_77.glb",
+    "blender_name": "Aset_Kiara_77",
+    "position": [
+      -45.8306,
+      12.2216,
+      -17.1978
+    ],
+    "quaternion": [
+      0.0,
+      0.993487,
+      -0.0,
+      0.113945
+    ],
+    "rotation_y": 2.913207,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "blender_position": [
+      -45.8306,
+      17.1978,
+      12.2216
+    ],
+    "blender_scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size_kb": 78.1
+  },
+  "aset_kiara_8": {
+    "file": "/models/aset_kiara_8.glb",
+    "blender_name": "Aset_Kiara_8",
+    "position": [
+      -59.5781,
+      10.1378,
+      -37.3104
+    ],
+    "quaternion": [
+      0.0,
+      0.626667,
+      -0.0,
+      0.779287
+    ],
+    "rotation_y": 1.354538,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "blender_position": [
+      -59.5781,
+      37.3104,
+      10.1378
+    ],
+    "blender_scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size_kb": 78.1
+  },
+  "aset_kiara_80": {
+    "file": "/models/aset_kiara_80.glb",
+    "blender_name": "Aset_Kiara_80",
+    "position": [
+      -64.3715,
+      10.4802,
+      -22.5167
+    ],
+    "quaternion": [
+      0.0,
+      -0.258163,
+      -0.0,
+      0.966101
+    ],
+    "rotation_y": -0.52224,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "blender_position": [
+      -64.3715,
+      22.5167,
+      10.4802
+    ],
+    "blender_scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size_kb": 78.1
+  },
+  "aset_kiara_83": {
+    "file": "/models/aset_kiara_83.glb",
+    "blender_name": "Aset_Kiara_83",
+    "position": [
+      30.7616,
+      1.94,
+      49.5239
+    ],
+    "quaternion": [
+      -0.0,
+      -0.801478,
+      0.0,
+      0.598024
+    ],
+    "rotation_y": -1.859527,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "blender_position": [
+      30.7616,
+      -49.5239,
+      1.94
+    ],
+    "blender_scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size_kb": 78.1
+  },
+  "aset_lautan_awan": {
+    "file": "/models/aset_lautan_awan.glb",
+    "blender_name": "Aset_Lautan_Awan",
+    "position": [
+      0.0,
+      0.0,
+      -0.0
+    ],
+    "quaternion": [
+      0.0,
+      0.0,
+      -0.0,
+      1.0
+    ],
+    "rotation_y": 0.0,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "blender_position": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "blender_scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size_kb": 173.2
+  },
+  "aset_mancing_danau": {
+    "file": "/models/aset_mancing_danau.glb",
+    "blender_name": "Aset_Mancing_Danau",
+    "position": [
+      11.8,
+      14.9982,
+      -82.8
+    ],
+    "quaternion": [
+      0.0,
+      0.916478,
+      -0.0,
+      0.400084
+    ],
+    "rotation_y": 2.318375,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "blender_position": [
+      11.8,
+      82.8,
+      14.9982
+    ],
+    "blender_scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size_kb": 22.0
+  },
+  "aset_pinus_12": {
+    "file": "/models/aset_pinus_12.glb",
+    "blender_name": "Aset_Pinus_12",
+    "position": [
+      57.576,
+      3.5966,
+      48.4308
+    ],
+    "quaternion": [
+      0.0,
+      -0.620925,
+      -0.0,
+      0.78387
+    ],
+    "rotation_y": -1.339845,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "blender_position": [
+      57.576,
+      -48.4308,
+      3.5966
+    ],
+    "blender_scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size_kb": 144.5
+  },
+  "aset_pinus_15": {
+    "file": "/models/aset_pinus_15.glb",
+    "blender_name": "Aset_Pinus_15",
+    "position": [
+      -16.4323,
+      9.7589,
+      -29.329
+    ],
+    "quaternion": [
+      0.0,
+      0.594271,
+      -0.0,
+      0.804265
+    ],
+    "rotation_y": 1.272719,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "blender_position": [
+      -16.4323,
+      29.329,
+      9.7589
+    ],
+    "blender_scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size_kb": 144.4
+  },
+  "aset_pinus_18": {
+    "file": "/models/aset_pinus_18.glb",
+    "blender_name": "Aset_Pinus_18",
+    "position": [
+      -10.0647,
+      14.589,
+      -39.3791
+    ],
+    "quaternion": [
+      0.0,
+      0.003145,
+      -0.0,
+      0.999995
+    ],
+    "rotation_y": 0.00629,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "blender_position": [
+      -10.0647,
+      39.3791,
+      14.589
+    ],
+    "blender_scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size_kb": 144.4
+  },
+  "aset_pinus_21": {
+    "file": "/models/aset_pinus_21.glb",
+    "blender_name": "Aset_Pinus_21",
+    "position": [
+      -31.5004,
+      9.8208,
+      -20.3233
+    ],
+    "quaternion": [
+      0.0,
+      0.698004,
+      -0.0,
+      0.716094
+    ],
+    "rotation_y": 1.545213,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "blender_position": [
+      -31.5004,
+      20.3233,
+      9.8208
+    ],
+    "blender_scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size_kb": 144.4
+  },
+  "aset_pinus_24": {
+    "file": "/models/aset_pinus_24.glb",
+    "blender_name": "Aset_Pinus_24",
+    "position": [
+      -18.7676,
+      1.2004,
+      59.204
+    ],
+    "quaternion": [
+      0.0,
+      0.814846,
+      -0.0,
+      0.579678
+    ],
+    "rotation_y": 1.904927,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "blender_position": [
+      -18.7676,
+      -59.204,
+      1.2004
+    ],
+    "blender_scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size_kb": 144.4
+  },
+  "aset_pinus_27": {
+    "file": "/models/aset_pinus_27.glb",
+    "blender_name": "Aset_Pinus_27",
+    "position": [
+      57.8015,
+      6.7783,
+      -6.916
+    ],
+    "quaternion": [
+      0.0,
+      0.162212,
+      -0.0,
+      0.986756
+    ],
+    "rotation_y": 0.325864,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "blender_position": [
+      57.8015,
+      6.916,
+      6.7783
+    ],
+    "blender_scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size_kb": 144.4
+  },
+  "aset_pinus_3": {
+    "file": "/models/aset_pinus_3.glb",
+    "blender_name": "Aset_Pinus_3",
+    "position": [
+      12.6125,
+      3.6007,
+      27.9595
+    ],
+    "quaternion": [
+      0.0,
+      -0.625759,
+      -0.0,
+      0.780016
+    ],
+    "rotation_y": -1.352209,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "blender_position": [
+      12.6125,
+      -27.9595,
+      3.6007
+    ],
+    "blender_scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size_kb": 144.4
+  },
+  "aset_pinus_30": {
+    "file": "/models/aset_pinus_30.glb",
+    "blender_name": "Aset_Pinus_30",
+    "position": [
+      -32.9459,
+      2.1138,
+      57.0591
+    ],
+    "quaternion": [
+      0.0,
+      0.877518,
+      -0.0,
+      0.479544
+    ],
+    "rotation_y": 2.141322,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "blender_position": [
+      -32.9459,
+      -57.0591,
+      2.1138
+    ],
+    "blender_scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size_kb": 144.4
+  },
+  "aset_pinus_33": {
+    "file": "/models/aset_pinus_33.glb",
+    "blender_name": "Aset_Pinus_33",
+    "position": [
+      -21.1706,
+      12.2391,
+      -42.5102
+    ],
+    "quaternion": [
+      0.0,
+      0.989611,
+      -0.0,
+      0.143772
+    ],
+    "rotation_y": 2.853049,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "blender_position": [
+      -21.1706,
+      42.5102,
+      12.2391
+    ],
+    "blender_scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size_kb": 144.4
+  },
+  "aset_pinus_36": {
+    "file": "/models/aset_pinus_36.glb",
+    "blender_name": "Aset_Pinus_36",
+    "position": [
+      23.5357,
+      0.5905,
+      63.1219
+    ],
+    "quaternion": [
+      0.0,
+      -0.494981,
+      -0.0,
+      0.868904
+    ],
+    "rotation_y": -1.035626,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "blender_position": [
+      23.5357,
+      -63.1219,
+      0.5905
+    ],
+    "blender_scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size_kb": 144.4
+  },
+  "aset_pinus_39": {
+    "file": "/models/aset_pinus_39.glb",
+    "blender_name": "Aset_Pinus_39",
+    "position": [
+      64.6639,
+      7.2722,
+      26.4619
+    ],
+    "quaternion": [
+      0.0,
+      0.094163,
+      -0.0,
+      0.995557
+    ],
+    "rotation_y": 0.188606,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "blender_position": [
+      64.6639,
+      -26.4619,
+      7.2722
+    ],
+    "blender_scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size_kb": 144.4
+  },
+  "aset_pinus_42": {
+    "file": "/models/aset_pinus_42.glb",
+    "blender_name": "Aset_Pinus_42",
+    "position": [
+      65.6957,
+      10.6489,
+      -35.7997
+    ],
+    "quaternion": [
+      0.0,
+      0.203949,
+      -0.0,
+      0.978982
+    ],
+    "rotation_y": 0.410779,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "blender_position": [
+      65.6957,
+      35.7997,
+      10.6489
+    ],
+    "blender_scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size_kb": 144.4
+  },
+  "aset_pinus_45": {
+    "file": "/models/aset_pinus_45.glb",
+    "blender_name": "Aset_Pinus_45",
+    "position": [
+      1.2089,
+      6.4719,
+      10.1695
+    ],
+    "quaternion": [
+      0.0,
+      0.847383,
+      -0.0,
+      0.530982
+    ],
+    "rotation_y": 2.022075,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "blender_position": [
+      1.2089,
+      -10.1695,
+      6.4719
+    ],
+    "blender_scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size_kb": 144.4
+  },
+  "aset_pinus_48": {
+    "file": "/models/aset_pinus_48.glb",
+    "blender_name": "Aset_Pinus_48",
+    "position": [
+      40.1946,
+      5.8072,
+      31.9575
+    ],
+    "quaternion": [
+      0.0,
+      0.534674,
+      -0.0,
+      0.845058
+    ],
+    "rotation_y": 1.128245,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "blender_position": [
+      40.1946,
+      -31.9575,
+      5.8072
+    ],
+    "blender_scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size_kb": 144.4
+  },
+  "aset_pinus_51": {
+    "file": "/models/aset_pinus_51.glb",
+    "blender_name": "Aset_Pinus_51",
+    "position": [
+      20.5007,
+      5.9099,
+      13.3595
+    ],
+    "quaternion": [
+      0.0,
+      -0.681885,
+      -0.0,
+      0.73146
+    ],
+    "rotation_y": -1.500673,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "blender_position": [
+      20.5007,
+      -13.3595,
+      5.9099
+    ],
+    "blender_scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size_kb": 144.4
+  },
+  "aset_pinus_54": {
+    "file": "/models/aset_pinus_54.glb",
+    "blender_name": "Aset_Pinus_54",
+    "position": [
+      -45.7128,
+      10.916,
+      -44.3165
+    ],
+    "quaternion": [
+      -0.0,
+      -0.917955,
+      0.0,
+      0.396685
+    ],
+    "rotation_y": -2.325788,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "blender_position": [
+      -45.7128,
+      44.3165,
+      10.916
+    ],
+    "blender_scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size_kb": 144.4
+  },
+  "aset_pinus_57": {
+    "file": "/models/aset_pinus_57.glb",
+    "blender_name": "Aset_Pinus_57",
+    "position": [
+      60.0728,
+      10.4471,
+      -33.8839
+    ],
+    "quaternion": [
+      0.0,
+      0.60212,
+      -0.0,
+      0.798406
+    ],
+    "rotation_y": 1.292307,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "blender_position": [
+      60.0728,
+      33.8839,
+      10.4471
+    ],
+    "blender_scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size_kb": 144.5
+  },
+  "aset_pinus_6": {
+    "file": "/models/aset_pinus_6.glb",
+    "blender_name": "Aset_Pinus_6",
+    "position": [
+      42.7432,
+      2.8827,
+      52.6785
+    ],
+    "quaternion": [
+      -0.0,
+      -0.787934,
+      0.0,
+      0.615759
+    ],
+    "rotation_y": -1.814894,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "blender_position": [
+      42.7432,
+      -52.6785,
+      2.8827
+    ],
+    "blender_scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size_kb": 144.4
+  },
+  "aset_pinus_60": {
+    "file": "/models/aset_pinus_60.glb",
+    "blender_name": "Aset_Pinus_60",
+    "position": [
+      16.907,
+      2.9316,
+      34.9732
+    ],
+    "quaternion": [
+      -0.0,
+      -0.812614,
+      0.0,
+      0.582803
+    ],
+    "rotation_y": -1.897246,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "blender_position": [
+      16.907,
+      -34.9732,
+      2.9316
+    ],
+    "blender_scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size_kb": 144.4
+  },
+  "aset_pinus_63": {
+    "file": "/models/aset_pinus_63.glb",
+    "blender_name": "Aset_Pinus_63",
+    "position": [
+      -34.0172,
+      12.2224,
+      -44.0022
+    ],
+    "quaternion": [
+      0.0,
+      -0.534694,
+      -0.0,
+      0.845045
+    ],
+    "rotation_y": -1.128292,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "blender_position": [
+      -34.0172,
+      44.0022,
+      12.2224
+    ],
+    "blender_scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size_kb": 144.4
+  },
+  "aset_pinus_66": {
+    "file": "/models/aset_pinus_66.glb",
+    "blender_name": "Aset_Pinus_66",
+    "position": [
+      -10.3379,
+      20.73,
+      -48.7149
+    ],
+    "quaternion": [
+      0.0,
+      0.567662,
+      -0.0,
+      0.823262
+    ],
+    "rotation_y": 1.207325,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "blender_position": [
+      -10.3379,
+      48.7149,
+      20.73
+    ],
+    "blender_scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size_kb": 144.4
+  },
+  "aset_pinus_69": {
+    "file": "/models/aset_pinus_69.glb",
+    "blender_name": "Aset_Pinus_69",
+    "position": [
+      13.1825,
+      12.9991,
+      -47.7699
+    ],
+    "quaternion": [
+      -0.0,
+      -0.847844,
+      0.0,
+      0.530246
+    ],
+    "rotation_y": -2.023811,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "blender_position": [
+      13.1825,
+      47.7699,
+      12.9991
+    ],
+    "blender_scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size_kb": 144.4
+  },
+  "aset_pinus_72": {
+    "file": "/models/aset_pinus_72.glb",
+    "blender_name": "Aset_Pinus_72",
+    "position": [
+      31.5817,
+      4.5418,
+      30.5572
+    ],
+    "quaternion": [
+      -0.0,
+      -0.899951,
+      0.0,
+      0.435991
+    ],
+    "rotation_y": -2.239314,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "blender_position": [
+      31.5817,
+      -30.5572,
+      4.5418
+    ],
+    "blender_scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size_kb": 144.4
+  },
+  "aset_pinus_75": {
+    "file": "/models/aset_pinus_75.glb",
+    "blender_name": "Aset_Pinus_75",
+    "position": [
+      -33.6699,
+      3.0867,
+      48.8277
+    ],
+    "quaternion": [
+      0.0,
+      0.781123,
+      -0.0,
+      0.624377
+    ],
+    "rotation_y": 1.792925,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "blender_position": [
+      -33.6699,
+      -48.8277,
+      3.0867
+    ],
+    "blender_scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size_kb": 144.4
+  },
+  "aset_pinus_78": {
+    "file": "/models/aset_pinus_78.glb",
+    "blender_name": "Aset_Pinus_78",
+    "position": [
+      -64.3059,
+      7.9625,
+      9.916
+    ],
+    "quaternion": [
+      0.0,
+      0.99964,
+      -0.0,
+      0.026846
+    ],
+    "rotation_y": 3.087895,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "blender_position": [
+      -64.3059,
+      -9.916,
+      7.9625
+    ],
+    "blender_scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size_kb": 144.5
+  },
+  "aset_pinus_81": {
+    "file": "/models/aset_pinus_81.glb",
+    "blender_name": "Aset_Pinus_81",
+    "position": [
+      -10.1713,
+      9.8966,
+      -29.5699
+    ],
+    "quaternion": [
+      0.0,
+      0.813096,
+      -0.0,
+      0.58213
+    ],
+    "rotation_y": 1.898902,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "blender_position": [
+      -10.1713,
+      29.5699,
+      9.8966
+    ],
+    "blender_scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size_kb": 144.4
+  },
+  "aset_pinus_84": {
+    "file": "/models/aset_pinus_84.glb",
+    "blender_name": "Aset_Pinus_84",
+    "position": [
+      -41.4958,
+      1.0794,
+      62.9222
+    ],
+    "quaternion": [
+      0.0,
+      -0.686458,
+      -0.0,
+      0.72717
+    ],
+    "rotation_y": -1.513213,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "blender_position": [
+      -41.4958,
+      -62.9222,
+      1.0794
+    ],
+    "blender_scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size_kb": 144.4
+  },
+  "aset_pinus_9": {
+    "file": "/models/aset_pinus_9.glb",
+    "blender_name": "Aset_Pinus_9",
+    "position": [
+      52.8379,
+      8.9843,
+      -23.7619
+    ],
+    "quaternion": [
+      -0.0,
+      -0.770446,
+      0.0,
+      0.637505
+    ],
+    "rotation_y": -1.759082,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "blender_position": [
+      52.8379,
+      23.7619,
+      8.9843
+    ],
+    "blender_scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size_kb": 144.4
+  },
+  "bendera_puncak": {
+    "file": "/models/bendera_puncak.glb",
+    "blender_name": "Bendera_Puncak",
+    "position": [
+      -6.0,
+      24.5,
+      -61.0
+    ],
+    "quaternion": [
+      0.0,
+      0.0,
+      -0.0,
+      1.0
+    ],
+    "rotation_y": 0.0,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "blender_position": [
+      -6.0,
+      61.0,
+      24.5
+    ],
+    "blender_scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size_kb": 12.2
+  },
+  "danau_segara_anak": {
+    "file": "/models/danau_segara_anak.glb",
+    "blender_name": "Danau_Segara_Anak",
+    "position": [
+      0.0,
+      0.0,
+      -0.0
+    ],
+    "quaternion": [
+      0.0,
+      0.0,
+      -0.0,
+      1.0
+    ],
+    "rotation_y": 0.0,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "blender_position": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "blender_scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size_kb": 137.8
+  },
+  "gazebo_basecamp": {
+    "file": "/models/gazebo_basecamp.glb",
+    "blender_name": "Gazebo_Basecamp",
+    "position": [
+      -6.8,
+      1.1378,
+      62.8
+    ],
+    "quaternion": [
+      0.0,
+      -0.190809,
+      -0.0,
+      0.981627
+    ],
+    "rotation_y": -0.383972,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "blender_position": [
+      -6.8,
+      -62.8,
+      1.1378
+    ],
+    "blender_scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size_kb": 34.7
+  },
+  "gerbang_base_camp": {
+    "file": "/models/gerbang_base_camp.glb",
+    "blender_name": "Gerbang_Base_Camp",
+    "position": [
+      0.0,
+      1.0,
+      64.0
+    ],
+    "quaternion": [
+      0.0,
+      0.0,
+      -0.0,
+      1.0
+    ],
+    "rotation_y": 0.0,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "blender_position": [
+      0.0,
+      -64.0,
+      1.0
+    ],
+    "blender_scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size_kb": 190.6
+  },
+  "mading_map": {
+    "file": "/models/mading_map.glb",
+    "blender_name": "Papan_Informasi_Shelter",
+    "position": [
+      -11.0,
+      1.1232,
+      63.3
+    ],
+    "quaternion": [
+      0.0,
+      -0.130526,
+      -0.0,
+      0.991445
+    ],
+    "rotation_y": -0.261799,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "blender_position": [
+      -11.0,
+      -63.3,
+      1.1232
+    ],
+    "blender_scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size_kb": 2057.1
+  },
+  "papan_jalur_danau": {
+    "file": "/models/papan_jalur_danau.glb",
+    "blender_name": "Papan_Jalur_Danau",
+    "position": [
+      1.5,
+      24.3251,
+      -63.0
+    ],
+    "quaternion": [
+      0.0,
+      -0.300706,
+      -0.0,
+      0.953717
+    ],
+    "rotation_y": -0.610865,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "blender_position": [
+      1.5,
+      63.0,
+      24.3251
+    ],
+    "blender_scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size_kb": 122.2
+  },
+  "papan_pos_1": {
+    "file": "/models/papan_pos_1.glb",
+    "blender_name": "Papan_Pos_1",
+    "position": [
+      -24.5,
+      4.8,
+      37.8
+    ],
+    "quaternion": [
+      0.0,
+      -0.173648,
+      -0.0,
+      0.984808
+    ],
+    "rotation_y": -0.349066,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "blender_position": [
+      -24.5,
+      -37.8,
+      4.8
+    ],
+    "blender_scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size_kb": 92.5
+  },
+  "papan_pos_2": {
+    "file": "/models/papan_pos_2.glb",
+    "blender_name": "Papan_Pos_2",
+    "position": [
+      16.5,
+      9.2,
+      -6.5
+    ],
+    "quaternion": [
+      0.0,
+      0.087156,
+      -0.0,
+      0.996195
+    ],
+    "rotation_y": 0.174533,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "blender_position": [
+      16.5,
+      6.5,
+      9.2
+    ],
+    "blender_scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size_kb": 128.8
+  },
+  "shelter_darurat_danau": {
+    "file": "/models/shelter_darurat_danau.glb",
+    "blender_name": "Shelter_Darurat_Danau",
+    "position": [
+      16.3,
+      15.4639,
+      -78.1
+    ],
+    "quaternion": [
+      0.0,
+      -0.442433,
+      -0.0,
+      0.896802
+    ],
+    "rotation_y": -0.916619,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "blender_position": [
+      16.3,
+      78.1,
+      15.4639
+    ],
+    "blender_scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size_kb": 157.5
+  },
+  "tempat_duduk_pos_1": {
+    "file": "/models/tempat_duduk_pos_1.glb",
+    "blender_name": "Tempat_Duduk_Pos_1",
+    "position": [
+      -26.0,
+      4.8,
+      32.0
+    ],
+    "quaternion": [
+      0.0,
+      0.0,
+      -0.0,
+      1.0
+    ],
+    "rotation_y": 0.0,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "blender_position": [
+      -26.0,
+      -32.0,
+      4.8
+    ],
+    "blender_scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size_kb": 13.6
+  },
+  "tenda_pos1_1": {
+    "file": "/models/tenda_pos1_1.glb",
+    "blender_name": "Tenda_Pos1_1",
+    "position": [
+      -30.6,
+      4.75,
+      36.0563
+    ],
+    "quaternion": [
+      0.0,
+      0.707107,
+      -0.0,
+      0.707107
+    ],
+    "rotation_y": 1.570796,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "blender_position": [
+      -30.6,
+      -36.0563,
+      4.75
+    ],
+    "blender_scale": [
+      1.25,
+      1.25,
+      1.25
+    ],
+    "ukiran_materials": [
+      "Mat_Ukiran_Tenda_1"
+    ],
+    "pengalaman": [
+      "AIK Tahsin Tutor | UMJ (10/2023 - 07/2026)"
+    ],
+    "size_kb": 2649.1
+  },
+  "tenda_pos1_2": {
+    "file": "/models/tenda_pos1_2.glb",
+    "blender_name": "Tenda_Pos1_2",
+    "position": [
+      -30.6,
+      4.75,
+      30.8563
+    ],
+    "quaternion": [
+      0.0,
+      0.707107,
+      -0.0,
+      0.707107
+    ],
+    "rotation_y": 1.570796,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "blender_position": [
+      -30.6,
+      -30.8563,
+      4.75
+    ],
+    "blender_scale": [
+      1.25,
+      1.25,
+      1.25
+    ],
+    "ukiran_materials": [
+      "Mat_Ukiran_Tenda_3"
+    ],
+    "pengalaman": [
+      "MSIB - Mobile Developer | Bangkit Academy (09/2024 - 01/2025)"
+    ],
+    "size_kb": 2463.1
+  },
+  "tenda_pos1_3": {
+    "file": "/models/tenda_pos1_3.glb",
+    "blender_name": "Tenda_Pos1_3",
+    "position": [
+      -30.6,
+      4.75,
+      25.6563
+    ],
+    "quaternion": [
+      0.0,
+      0.707107,
+      -0.0,
+      0.707107
+    ],
+    "rotation_y": 1.570796,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "blender_position": [
+      -30.6,
+      -25.6563,
+      4.75
+    ],
+    "blender_scale": [
+      1.25,
+      1.25,
+      1.25
+    ],
+    "ukiran_materials": [
+      "Mat_Ukiran_Tenda_5"
+    ],
+    "pengalaman": [
+      "Teacher (TJKT) | SMK Letris Indonesia 17 (08/2025 - 06/2026)"
+    ],
+    "size_kb": 2753.2
+  },
+  "tenda_pos1_4": {
+    "file": "/models/tenda_pos1_4.glb",
+    "blender_name": "Tenda_Pos1_4",
+    "position": [
+      -21.4,
+      4.75,
+      36.0563
+    ],
+    "quaternion": [
+      -0.0,
+      -0.707107,
+      0.0,
+      0.707107
+    ],
+    "rotation_y": -1.570796,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "blender_position": [
+      -21.4,
+      -36.0563,
+      4.75
+    ],
+    "blender_scale": [
+      1.25,
+      1.25,
+      1.25
+    ],
+    "ukiran_materials": [
+      "Mat_Ukiran_Tenda_2"
+    ],
+    "pengalaman": [
+      "Laboratory Research Assist. | UMJ (10/2023 - Sekarang)"
+    ],
+    "size_kb": 4075.3
+  },
+  "tenda_pos1_5": {
+    "file": "/models/tenda_pos1_5.glb",
+    "blender_name": "Tenda_Pos1_5",
+    "position": [
+      -21.4,
+      4.75,
+      30.8563
+    ],
+    "quaternion": [
+      -0.0,
+      -0.707107,
+      0.0,
+      0.707107
+    ],
+    "rotation_y": -1.570796,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "blender_position": [
+      -21.4,
+      -30.8563,
+      4.75
+    ],
+    "blender_scale": [
+      1.25,
+      1.25,
+      1.25
+    ],
+    "ukiran_materials": [
+      "Mat_Ukiran_Tenda_4"
+    ],
+    "pengalaman": [
+      "Studi Independen - ML | DBS Foundation (02/2025 - 08/2025)"
+    ],
+    "size_kb": 3076.5
+  },
+  "tenda_pos1_6": {
+    "file": "/models/tenda_pos1_6.glb",
+    "blender_name": "Tenda_Pos1_6",
+    "position": [
+      -21.4,
+      4.75,
+      25.6563
+    ],
+    "quaternion": [
+      -0.0,
+      -0.707107,
+      0.0,
+      0.707107
+    ],
+    "rotation_y": -1.570796,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "blender_position": [
+      -21.4,
+      -25.6563,
+      4.75
+    ],
+    "blender_scale": [
+      1.25,
+      1.25,
+      1.25
+    ],
+    "ukiran_materials": [
+      "Mat_Ukiran_Tenda_6"
+    ],
+    "pengalaman": [
+      "Web & App Developer | PT. Radio Elshinta (09/2026 - Sekarang)"
+    ],
+    "size_kb": 2738.8
+  },
+  "tenda_pos2_1": {
+    "file": "/models/tenda_pos2_1.glb",
+    "blender_name": "Tenda_Pos2_1",
+    "position": [
+      24.2489,
+      9.18,
+      -10.288
+    ],
+    "quaternion": [
+      0.0,
+      0.883198,
+      -0.0,
+      0.469
+    ],
+    "rotation_y": 2.165276,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "blender_position": [
+      24.2489,
+      10.288,
+      9.18
+    ],
+    "blender_scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size_kb": 32.4
+  },
+  "tenda_pos2_2": {
+    "file": "/models/tenda_pos2_2.glb",
+    "blender_name": "Tenda_Pos2_2",
+    "position": [
+      23.3976,
+      9.18,
+      -14.9494
+    ],
+    "quaternion": [
+      0.0,
+      0.612183,
+      -0.0,
+      0.790716
+    ],
+    "rotation_y": 1.317637,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "blender_position": [
+      23.3976,
+      14.9494,
+      9.18
+    ],
+    "blender_scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size_kb": 32.4
+  },
+  "tenda_pos2_3": {
+    "file": "/models/tenda_pos2_3.glb",
+    "blender_name": "Tenda_Pos2_3",
+    "position": [
+      26.5488,
+      9.18,
+      -18.5753
+    ],
+    "quaternion": [
+      0.0,
+      0.223069,
+      -0.0,
+      0.974803
+    ],
+    "rotation_y": 0.449924,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "blender_position": [
+      26.5488,
+      18.5753,
+      9.18
+    ],
+    "blender_scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size_kb": 32.4
+  },
+  "tenda_pos2_4": {
+    "file": "/models/tenda_pos2_4.glb",
+    "blender_name": "Tenda_Pos2_4",
+    "position": [
+      31.4512,
+      9.18,
+      -18.5753
+    ],
+    "quaternion": [
+      0.0,
+      -0.223069,
+      -0.0,
+      0.974803
+    ],
+    "rotation_y": -0.449924,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "blender_position": [
+      31.4512,
+      18.5753,
+      9.18
+    ],
+    "blender_scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size_kb": 32.4
+  },
+  "tenda_pos2_5": {
+    "file": "/models/tenda_pos2_5.glb",
+    "blender_name": "Tenda_Pos2_5",
+    "position": [
+      34.6024,
+      9.18,
+      -14.9494
+    ],
+    "quaternion": [
+      0.0,
+      -0.612183,
+      -0.0,
+      0.790716
+    ],
+    "rotation_y": -1.317637,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "blender_position": [
+      34.6024,
+      14.9494,
+      9.18
+    ],
+    "blender_scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size_kb": 32.4
+  },
+  "tenda_pos2_6": {
+    "file": "/models/tenda_pos2_6.glb",
+    "blender_name": "Tenda_Pos2_6",
+    "position": [
+      33.7511,
+      9.18,
+      -10.288
+    ],
+    "quaternion": [
+      -0.0,
+      -0.883198,
+      0.0,
+      0.469
+    ],
+    "rotation_y": -2.165276,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "blender_position": [
+      33.7511,
+      10.288,
+      9.18
+    ],
+    "blender_scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size_kb": 32.4
+  },
+  "terrain_gunung": {
+    "file": "/models/terrain_gunung.glb",
+    "blender_name": "Terrain_Gunung",
+    "position": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "quaternion": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "rotation_y": 0.0,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size_kb": 1053.3
+  },
+  "tugu_puncak_1": {
+    "file": "/models/tugu_puncak_1.glb",
+    "blender_name": "Tugu_Puncak_1",
+    "position": [
+      -9.0,
+      24.48,
+      -58.2
+    ],
+    "quaternion": [
+      0.0,
+      0.0,
+      -0.0,
+      1.0
+    ],
+    "rotation_y": 0.0,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "blender_position": [
+      -9.0,
+      58.2,
+      24.48
+    ],
+    "blender_scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size_kb": 263.7
+  },
+  "tugu_puncak_2": {
+    "file": "/models/tugu_puncak_2.glb",
+    "blender_name": "Tugu_Puncak_2",
+    "position": [
+      -3.0,
+      24.48,
+      -58.2
+    ],
+    "quaternion": [
+      0.0,
+      0.0,
+      -0.0,
+      1.0
+    ],
+    "rotation_y": 0.0,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "blender_position": [
+      -3.0,
+      58.2,
+      24.48
+    ],
+    "blender_scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size_kb": 61.0
+  },
+  "tugu_puncak_3": {
+    "file": "/models/tugu_puncak_3.glb",
+    "blender_name": "Tugu_Puncak_3",
+    "position": [
+      -9.0,
+      24.48,
+      -63.8
+    ],
+    "quaternion": [
+      0.0,
+      0.0,
+      -0.0,
+      1.0
+    ],
+    "rotation_y": 0.0,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "blender_position": [
+      -9.0,
+      63.8,
+      24.48
+    ],
+    "blender_scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size_kb": 214.1
+  },
+  "tugu_puncak_4": {
+    "file": "/models/tugu_puncak_4.glb",
+    "blender_name": "Tugu_Puncak_4",
+    "position": [
+      -3.0,
+      24.48,
+      -63.8
+    ],
+    "quaternion": [
+      0.0,
+      0.0,
+      -0.0,
+      1.0
+    ],
+    "rotation_y": 0.0,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "blender_position": [
+      -3.0,
+      63.8,
+      24.48
+    ],
+    "blender_scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size_kb": 108.5
+  },
+  "vegetasi_danau": {
+    "file": "/models/vegetasi_danau.glb",
+    "blender_name": "Vegetasi_Danau",
+    "position": [
+      0.0,
+      0.0,
+      -0.0
+    ],
+    "quaternion": [
+      0.0,
+      0.0,
+      -0.0,
+      1.0
+    ],
+    "rotation_y": 0.0,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "blender_position": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "blender_scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size_kb": 316.5
+  },
+  "warung_nyak_john": {
+    "file": "/models/warung_nyak_john.glb",
+    "blender_name": "Warung_Nyak_John",
+    "position": [
+      10.0,
+      9.2,
+      -18.0
+    ],
+    "quaternion": [
+      0.0,
+      -0.087156,
+      -0.0,
+      0.996195
+    ],
+    "rotation_y": -0.174533,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "blender_position": [
+      10.0,
+      18.0,
+      9.2
+    ],
+    "blender_scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size_kb": 156.8
+  },
+  "judul_fauzan_azima": {
+    "file": "/models/judul_fauzan_azima.glb",
+    "blender_name": "judul_fauzan_azima",
+    "position": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "quaternion": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "rotation_y": 0.0,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size_kb": 81.1
+  },
+  "lingkungan_rumput": {
+    "file": "/models/lingkungan_rumput.glb",
+    "blender_name": "lingkungan_rumput",
+    "position": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "quaternion": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "rotation_y": 0.0,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size_kb": 104.4
+  }
+}

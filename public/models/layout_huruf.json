@@ -1,0 +1,167 @@
+[
+  {
+    "char": "F",
+    "model": "huruf/huruf_F.glb",
+    "name": "Huruf_01_F",
+    "pos": [
+      -5.048,
+      0.417,
+      67.6
+    ],
+    "size": [
+      0.469,
+      0.834,
+      0.49
+    ]
+  },
+  {
+    "char": "A",
+    "model": "huruf/huruf_A.glb",
+    "name": "Huruf_02_A",
+    "pos": [
+      -4.125,
+      0.419,
+      67.6
+    ],
+    "size": [
+      0.843,
+      0.839,
+      0.49
+    ]
+  },
+  {
+    "char": "U",
+    "model": "huruf/huruf_U.glb",
+    "name": "Huruf_03_U",
+    "pos": [
+      -3.174,
+      0.422,
+      67.6
+    ],
+    "size": [
+      0.725,
+      0.845,
+      0.49
+    ]
+  },
+  {
+    "char": "Z",
+    "model": "huruf/huruf_Z.glb",
+    "name": "Huruf_04_Z",
+    "pos": [
+      -2.224,
+      0.417,
+      67.6
+    ],
+    "size": [
+      0.806,
+      0.834,
+      0.49
+    ]
+  },
+  {
+    "char": "A",
+    "model": "huruf/huruf_A.glb",
+    "name": "Huruf_05_A",
+    "pos": [
+      -1.275,
+      0.419,
+      67.6
+    ],
+    "size": [
+      0.843,
+      0.839,
+      0.49
+    ]
+  },
+  {
+    "char": "N",
+    "model": "huruf/huruf_N.glb",
+    "name": "Huruf_06_N",
+    "pos": [
+      -0.326,
+      0.417,
+      67.6
+    ],
+    "size": [
+      0.777,
+      0.834,
+      0.49
+    ]
+  },
+  {
+    "char": "A",
+    "model": "huruf/huruf_A.glb",
+    "name": "Huruf_07_A",
+    "pos": [
+      1.275,
+      0.419,
+      67.6
+    ],
+    "size": [
+      0.843,
+      0.839,
+      0.49
+    ]
+  },
+  {
+    "char": "Z",
+    "model": "huruf/huruf_Z.glb",
+    "name": "Huruf_08_Z",
+    "pos": [
+      2.226,
+      0.417,
+      67.6
+    ],
+    "size": [
+      0.806,
+      0.834,
+      0.49
+    ]
+  },
+  {
+    "char": "I",
+    "model": "huruf/huruf_I.glb",
+    "name": "Huruf_09_I",
+    "pos": [
+      3.175,
+      0.417,
+      67.6
+    ],
+    "size": [
+      0.163,
+      0.834,
+      0.49
+    ]
+  },
+  {
+    "char": "M",
+    "model": "huruf/huruf_M.glb",
+    "name": "Huruf_10_M",
+    "pos": [
+      4.126,
+      0.417,
+      67.6
+    ],
+    "size": [
+      0.781,
+      0.834,
+      0.49
+    ]
+  },
+  {
+    "char": "A",
+    "model": "huruf/huruf_A.glb",
+    "name": "Huruf_11_A",
+    "pos": [
+      5.075,
+      0.419,
+      67.6
+    ],
+    "size": [
+      0.843,
+      0.839,
+      0.49
+    ]
+  }
+]

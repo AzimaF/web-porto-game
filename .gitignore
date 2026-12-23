@@ -1,0 +1,9 @@
+node_modules/
+dist/
+*.fbx
+*.blend
+*.blend1
+*.pdf
+.DS_Store
+Thumbs.db
+*.log
