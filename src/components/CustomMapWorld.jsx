@@ -1307,10 +1307,11 @@ export default function CustomMapWorld({
       curr = curr.parent;
     }
 
-    // Jika sedang zoom-in di Warung dan user klik area luar/map, langsung keluar dari Warung!
+    // Jika sedang zoom-in di Warung dan user klik area luar/map, langsung keluar & mundur rapi ke belakang bangku!
     if (hikerPosRef?.current?.focusCam && hikerPosRef.current.isSitting) {
       hikerPosRef.current.isSitting = false;
       hikerPosRef.current.focusCam = null;
+      hikerPosRef.current.z = Math.max(hikerPosRef.current.z, -13.45);
       onSelectProject(null);
     }
   };

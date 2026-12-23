@@ -74,6 +74,9 @@ export default function HUD({
     const onKey = (e) => {
       if (e.code === 'Escape') {
         if (hikerPosRef?.current) {
+          if (hikerPosRef.current.isSitting) {
+            hikerPosRef.current.z = Math.max(hikerPosRef.current.z, -13.45);
+          }
           hikerPosRef.current.isSitting = false;
           hikerPosRef.current.focusCam = null;
           hikerPosRef.current.autoWalkTo = null;
