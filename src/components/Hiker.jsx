@@ -513,11 +513,23 @@ export default function Hiker({
     const camGroundY = sampleMapHeight(camX, camZ, -100);
     const camY = Math.max(hikerPosRef.current.y + offsetY, camGroundY + 1.85);
 
-    // Jika sedang melihat Mading MAP: arahkan kamera 3D zoom-in lurus ke papan Mading 3D asli!
+    // Responsif FOV otomatis untuk semua device (HP portrait, tablet, dan desktop)
+    const targetFov = camera.aspect < 0.85 ? 62 : camera.aspect < 1.2 ? 56 : 50;
+    if (Math.abs(camera.fov - targetFov) > 0.1) {
+      camera.fov = THREE.MathUtils.lerp(camera.fov, targetFov, Math.min(1, dt * 8));
+      camera.updateProjectionMatrix();
+    }
+
+    // Jika sedang melihat Mading MAP atau Proyek Warung: arahkan kamera 3D zoom-in responsif untuk semua rasio layar!
     if (hikerPosRef.current.focusCam) {
       const { pos, look } = hikerPosRef.current.focusCam;
-      camera.position.lerp(new THREE.Vector3(pos[0], pos[1], pos[2]), Math.min(1, dt * 6.5));
-      camTargetRef.current.lerp(new THREE.Vector3(look[0], look[1], look[2]), Math.min(1, dt * 8));
+      const lookVec = new THREE.Vector3(look[0], look[1], look[2]);
+      const basePos = new THREE.Vector3(pos[0], pos[1], pos[2]);
+      const aspect = camera.aspect || 1;
+      const distMult = aspect < 1.25 ? Math.min(2.25, 1.32 / Math.max(aspect, 0.45)) : 1.0;
+      const responsivePos = lookVec.clone().add(basePos.clone().sub(lookVec).multiplyScalar(distMult));
+      camera.position.lerp(responsivePos, Math.min(1, dt * 6.5));
+      camTargetRef.current.lerp(lookVec, Math.min(1, dt * 8));
       camera.lookAt(camTargetRef.current);
       return;
     }
