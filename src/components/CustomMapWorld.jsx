@@ -1005,17 +1005,22 @@ export default function CustomMapWorld({
         name.startsWith('Tempat_Duduk') ||
         name.startsWith('Batang_') ||
         name === 'Warung_Nyak_John' ||
+        name === 'Bangku_Pengunjung' ||
+        name === 'Meja_Pengunjung' ||
         name === 'Shelter_Darurat_Danau' ||
         name === 'Gazebo_Basecamp' ||
         name.startsWith('ApiUnggun_Pos_') ||
         /^Tugu_Puncak_(Instagram|Email|GitHub|LinkedIn|Browser|X|Threads|\d+)$/i.test(name) ||
         name === 'Bendera_Puncak'
       ) {
+        obj.updateWorldMatrix(true, false);
         const wp = new THREE.Vector3();
         obj.getWorldPosition(wp);
         const radius = name === 'Warung_Nyak_John' || name === 'Shelter_Darurat_Danau'
           ? 2.8
-          : name === 'Gazebo_Basecamp'
+          : name === 'Bangku_Pengunjung' || name === 'Meja_Pengunjung'
+            ? 0.85
+            : name === 'Gazebo_Basecamp'
             ? 1.75
             : name.startsWith('Tenda_Kanopi_')
               ? 1.18
