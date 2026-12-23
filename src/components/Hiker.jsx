@@ -304,15 +304,15 @@ export default function Hiker({
     const isMoving = inputX !== 0 || inputZ !== 0;
     const isSprinting = isMoving && keysRef.current.sprint;
 
-    // Deteksi air dangkal (masih jalan biasa) vs air dalam (< 13.45 baru berenang/mengapung!)
+    // Deteksi air dangkal (masih jalan biasa) vs air dalam (permukaan Danau_Segara_Anak di y=14.55; < 13.35 baru berenang!)
     const OUTER_GROUND_Y = 0.02;
     const groundYNow = sampleMapHeight(hikerPosRef.current.x, hikerPosRef.current.z, OUTER_GROUND_Y);
     const inLakeArea =
-      hikerPosRef.current.z < -66 &&
-      hikerPosRef.current.z > -118 &&
-      hikerPosRef.current.x > -34 &&
-      hikerPosRef.current.x < 34;
-    const isSwimming = inLakeArea && groundYNow < 13.45;
+      hikerPosRef.current.z < -72 &&
+      hikerPosRef.current.z > -135 &&
+      hikerPosRef.current.x > -42 &&
+      hikerPosRef.current.x < 30;
+    const isSwimming = inLakeArea && groundYNow < 13.35;
 
     // Kontrol menyelam (tahan C / Ctrl) & naik ke permukaan (Space) saat di air dalam
     if (isSwimming && !isModalOpen) {
@@ -325,11 +325,11 @@ export default function Hiker({
       diveDepthRef.current = 0;
     }
 
-    // Ketinggian renang: saat berenang maju (13.05) & mengapung (12.85) agar hanya kepala & bahu di atas air!
+    // Ketinggian renang pas di permukaan air (y=14.55): berenang maju (14.15) & mengapung (13.35) agar kepala & bahu selalu di atas air!
     const computeSwimY = (floorY, movingNow) => {
-      const baseSurface = movingNow ? 13.05 : 12.85;
+      const baseSurface = movingNow ? 14.15 : 13.35;
       const surfaceY = baseSurface + Math.sin(t * 2.5) * 0.06;
-      return Math.max(floorY + 0.2, surfaceY - diveDepthRef.current);
+      return Math.max(floorY + 0.25, surfaceY - diveDepthRef.current);
     };
 
     // Auto-walk halus menuju Mading (berdiri) atau Bangku Warung (duduk) sebelum kamera zoom-in!
