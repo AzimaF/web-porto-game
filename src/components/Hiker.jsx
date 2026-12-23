@@ -152,6 +152,19 @@ export default function Hiker({
   const downDir = useMemo(() => new THREE.Vector3(0, -1, 0), []);
   const rayOrigin = useMemo(() => new THREE.Vector3(), []);
 
+  const waterObjRef = useRef(null);
+  const sampleWaterHeight = (x, z) => {
+    if (!waterObjRef.current && rootScene) {
+      waterObjRef.current = rootScene.getObjectByName('Danau_Segara_Anak') || null;
+    }
+    const wObj = waterObjRef.current;
+    if (!wObj) return null;
+    rayOrigin.set(x, 80, z);
+    raycaster.set(rayOrigin, downDir);
+    const hits = raycaster.intersectObject(wObj, true);
+    return hits.length > 0 ? hits[0].point.y : null;
+  };
+
   const { camera, gl, scene: rootScene } = useThree();
 
   // Pre-compile shader semua 6 model di GPU sekali saat awal agar transisi hujan & berenang ringan tanpa lag!
@@ -304,15 +317,12 @@ export default function Hiker({
     const isMoving = inputX !== 0 || inputZ !== 0;
     const isSprinting = isMoving && keysRef.current.sprint;
 
-    // Deteksi air dangkal (masih jalan biasa) vs air dalam (permukaan Danau_Segara_Anak di y=14.55; < 13.35 baru berenang!)
+    // Deteksi air nyata via raycast langsung ke mesh Danau_Segara_Anak!
+    // Tidak akan pernah berenang di daratan atau di tepian dangkal (kedalaman air harus > 1.05m).
     const OUTER_GROUND_Y = 0.02;
     const groundYNow = sampleMapHeight(hikerPosRef.current.x, hikerPosRef.current.z, OUTER_GROUND_Y);
-    const inLakeArea =
-      hikerPosRef.current.z < -72 &&
-      hikerPosRef.current.z > -135 &&
-      hikerPosRef.current.x > -42 &&
-      hikerPosRef.current.x < 30;
-    const isSwimming = inLakeArea && groundYNow < 13.35;
+    const waterYNow = sampleWaterHeight(hikerPosRef.current.x, hikerPosRef.current.z);
+    const isSwimming = waterYNow !== null && (waterYNow - groundYNow) > 1.05;
 
     // Kontrol menyelam (tahan C / Ctrl) & naik ke permukaan (Space) saat di air dalam
     if (isSwimming && !isModalOpen) {
@@ -325,10 +335,11 @@ export default function Hiker({
       diveDepthRef.current = 0;
     }
 
-    // Ketinggian renang pas di permukaan air (y=14.55): berenang maju (14.15) & mengapung (13.35) agar kepala & bahu selalu di atas air!
-    const computeSwimY = (floorY, movingNow) => {
-      const baseSurface = movingNow ? 14.15 : 13.35;
-      const surfaceY = baseSurface + Math.sin(t * 2.5) * 0.06;
+    // Ketinggian renang mengikuti permukaan air raycast (waterY) secara presisi:
+    // berenang maju (waterY - 0.52) & mengapung diam (waterY - 1.38) agar kepala & bahu selalu tepat di permukaan air!
+    const computeSwimY = (floorY, waterY, movingNow) => {
+      const baseSurface = movingNow ? waterY - 0.52 : waterY - 1.38;
+      const surfaceY = baseSurface + Math.sin(t * 2.5) * 0.05;
       return Math.max(floorY + 0.25, surfaceY - diveDepthRef.current);
     };
 
@@ -430,8 +441,9 @@ export default function Hiker({
       if (hitTag) soundEngine.playBump(hitTag);
 
       const sampledY = sampleMapHeight(nextX, nextZ, OUTER_GROUND_Y);
-      const nextInLake = nextZ < -66 && nextZ > -118 && nextX > -34 && nextX < 34 && sampledY < 13.45;
-      const targetY = nextInLake ? computeSwimY(sampledY, true) : sampledY + 0.01;
+      const nextWaterY = sampleWaterHeight(nextX, nextZ);
+      const nextInLake = nextWaterY !== null && (nextWaterY - sampledY) > 1.05;
+      const targetY = nextInLake ? computeSwimY(sampledY, nextWaterY, true) : sampledY + 0.01;
       // Transisi Y halus agar sepatu selalu menapak pas di tanah/tanjakan (tidak melayang!)
       const smoothY = hikerPosRef.current.y + (targetY - hikerPosRef.current.y) * Math.min(1, dt * (nextInLake ? 9 : 22));
       hikerPosRef.current.set(nextX, smoothY, nextZ);
@@ -450,7 +462,7 @@ export default function Hiker({
         }
       }
     } else {
-      const targetY = isSwimming ? computeSwimY(groundYNow, false) : groundYNow + 0.01;
+      const targetY = isSwimming ? computeSwimY(groundYNow, waterYNow, false) : groundYNow + 0.01;
       hikerPosRef.current.y += (targetY - hikerPosRef.current.y) * Math.min(1, dt * 14);
       stepTimerRef.current = 0.25;
     }
@@ -461,13 +473,13 @@ export default function Hiker({
       bodyTiltRef.current.rotation.z = 0;
     }
 
-    // Animasi riak air melingkar di permukaan danau saat berenang
+    // Animasi riak air melingkar tepat di permukaan air raycast (waterYNow) saat berenang
     if (swimRippleRef.current) {
-      swimRippleRef.current.visible = isSwimming && diveDepthRef.current < 0.8;
+      swimRippleRef.current.visible = isSwimming && waterYNow !== null && diveDepthRef.current < 0.8;
       if (swimRippleRef.current.visible) {
         const pulse = (t * 0.9) % 1;
         swimRippleRef.current.scale.setScalar(0.7 + pulse * 1.4);
-        swimRippleRef.current.position.y = 14.98 - hikerPosRef.current.y;
+        swimRippleRef.current.position.y = (waterYNow + 0.04) - hikerPosRef.current.y;
       }
     }
 
