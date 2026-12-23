@@ -336,9 +336,9 @@ export default function Hiker({
     }
 
     // Ketinggian renang mengikuti permukaan air raycast (waterY) secara presisi:
-    // berenang maju (waterY - 0.52) & mengapung diam (waterY - 1.38) agar kepala & bahu selalu tepat di permukaan air!
+    // berenang maju (waterY - 0.92) & mengapung diam (waterY - 1.42) agar badan masuk ke dalam air (tidak di atas air)!
     const computeSwimY = (floorY, waterY, movingNow) => {
-      const baseSurface = movingNow ? waterY - 0.52 : waterY - 1.38;
+      const baseSurface = movingNow ? waterY - 0.92 : waterY - 1.42;
       const surfaceY = baseSurface + Math.sin(t * 2.5) * 0.05;
       return Math.max(floorY + 0.25, surfaceY - diveDepthRef.current);
     };
