@@ -1318,18 +1318,6 @@ export default function CustomMapWorld({
         onSelectProject(PROJECTS[warungProjIdx]);
         return;
       }
-      const mPos1 = name.match(/^Tenda_Pos1_(\d+)/);
-      if (mPos1) {
-        e.stopPropagation();
-        onSelectExperience(EXPERIENCES[(parseInt(mPos1[1], 10) - 1) % EXPERIENCES.length]);
-        return;
-      }
-      const mPos2 = name.match(/^Tenda_Pos2_(\d+)/);
-      if (mPos2) {
-        e.stopPropagation();
-        onSelectProject(PROJECTS[(parseInt(mPos2[1], 10) - 1) % PROJECTS.length]);
-        return;
-      }
       const mTugu = name.match(/^Tugu_Puncak_(Instagram|Email|GitHub|LinkedIn|Browser|X|Threads|\d+)/i);
       if (mTugu) {
         e.stopPropagation();
