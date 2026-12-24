@@ -395,11 +395,11 @@ export default function Hiker({
       if (grp) grp.visible = k === activeKey;
     });
 
-    // Jalankan animasi jalan hanya saat bergerak di darat; animasi swim & float terus berjalan mulus
-    const walkActs = isRainy ? rainWalkAnims.actions : dryWalkAnims.actions;
+    // Jalankan animasi jalan saat bergerak manual maupun auto-walk ke Mading/Warung; animasi swim & float terus berjalan mulus
+    const walkActs = displayedRainRef.current ? rainWalkAnims.actions : dryWalkAnims.actions;
     const walkFirst = walkActs && Object.values(walkActs)[0];
     if (walkFirst) {
-      walkFirst.paused = !isMoving || isSwimming;
+      walkFirst.paused = !(isMoving || isAutoWalking) || isSwimming;
       walkFirst.timeScale = isSprinting ? 1.35 : 0.95;
     }
 
