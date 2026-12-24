@@ -1382,24 +1382,29 @@ export default function CustomMapWorld({
         object={scene}
         onClick={handlePointerClick}
         onPointerOver={(e) => {
+          e.stopPropagation();
           let curr = e.object;
+          let isInteractive = false;
           while (curr) {
             const n = curr.name || '';
             if (
               n === 'Dinding_Belakang' ||
               n.startsWith('Tombol_Prev_Kopi') ||
               n.startsWith('Tombol_Next_Kopi') ||
-              /^Tugu_Puncak_(Instagram|Email|GitHub|LinkedIn|Browser|X|Threads|\d+)/i.test(n)
+              /^Tugu_Puncak_(Instagram|Email|GitHub|LinkedIn|Browser|X|Threads|\d+)/i.test(n) ||
+              /mading|peta3d|poster|map_porto/i.test(n)
             ) {
-              e.stopPropagation();
-              document.body.style.cursor = 'pointer';
-              return;
+              isInteractive = true;
+              break;
             }
             curr = curr.parent;
           }
+          document.body.style.cursor = isInteractive ? 'pointer' : 'auto';
         }}
-        onPointerOut={() => {
-          document.body.style.cursor = 'auto';
+        onPointerOut={(e) => {
+          if (e.intersections.length === 0) {
+            document.body.style.cursor = 'auto';
+          }
         }}
       />
 
