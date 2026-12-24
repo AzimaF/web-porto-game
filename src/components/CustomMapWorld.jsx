@@ -554,6 +554,7 @@ export default function CustomMapWorld({
   onSelectExperience,
   onSelectProject,
   onOpenMap,
+  onCloseMap,
   timeOfDay,
   weather,
 }) {
@@ -572,6 +573,10 @@ export default function CustomMapWorld({
   const warungSlideAnimRef = useRef(1.0);
   const tentZippersRef = useRef([]);
   const tentDoorsRef = useRef([]);
+  const prevBtnRef = useRef(null);
+  const nextBtnRef = useRef(null);
+  const prevSwingRef = useRef({ angle: 0, vel: 0 });
+  const nextSwingRef = useRef({ angle: 0, vel: 0 });
   const doorOpenTimerRef = useRef(0);
   const prevRainyForDoorsRef = useRef(isRainy);
   const treeFoliageRef = useRef([]);
@@ -968,6 +973,16 @@ export default function CustomMapWorld({
         });
       }
 
+      // Simpan referensi tombol gantung < dan > di Warung agar bisa berayun fleksibel saat diklik/ditekan!
+      if (name === 'Tombol_Prev_Kopi') {
+        if (obj.userData.baseRotX === undefined) obj.userData.baseRotX = obj.rotation.x;
+        prevBtnRef.current = obj;
+      }
+      if (name === 'Tombol_Next_Kopi') {
+        if (obj.userData.baseRotX === undefined) obj.userData.baseRotX = obj.rotation.x;
+        nextBtnRef.current = obj;
+      }
+
       // Kumpulkan pintu lingkaran tenda (Pintu_Tenda_Pos1/2_*) dari map-porto.glb terbaru agar membuka & menutup rapat!
       if (/^Pintu_Tenda_Pos[12]_\d+$/.test(name)) {
         tentDoors.push({
@@ -1091,8 +1106,10 @@ export default function CustomMapWorld({
     const onKeyDown = (e) => {
       if (!hikerPosRef?.current?.isSitting) return;
       if (e.code === 'ArrowRight' || e.key === '>' || e.key === '.') {
+        nextSwingRef.current.vel = -8.5;
         setWarungProjIdx((i) => (i + 1) % PROJECTS.length);
       } else if (e.code === 'ArrowLeft' || e.key === '<' || e.key === ',') {
+        prevSwingRef.current.vel = -8.5;
         setWarungProjIdx((i) => (i - 1 + PROJECTS.length) % PROJECTS.length);
       }
     };
@@ -1161,6 +1178,20 @@ export default function CustomMapWorld({
       doorOpenTimerRef.current = Math.max(0, doorOpenTimerRef.current - dt);
     }
     const doorsOpen = doorOpenTimerRef.current > 0;
+
+    // Animasi ayunan fleksibel (pendulum teredam) seperti ditoyor saat tombol < atau > di Warung diklik!
+    [
+      [prevBtnRef.current, prevSwingRef.current],
+      [nextBtnRef.current, nextSwingRef.current],
+    ].forEach(([btn, sw]) => {
+      if (!btn) return;
+      if (Math.abs(sw.angle) > 0.0005 || Math.abs(sw.vel) > 0.0005) {
+        const acc = -48 * sw.angle - 5.2 * sw.vel;
+        sw.vel += acc * dt;
+        sw.angle += sw.vel * dt;
+        btn.rotation.x = (btn.userData.baseRotX || 0) + sw.angle;
+      }
+    });
 
     // Animasi pintu oval kiri & kanan tenda membuka mulus ke tepi oval (scale.x) & menutup 100% rapat kembali!
     for (let i = 0; i < tentDoorsRef.current.length; i++) {
@@ -1253,15 +1284,26 @@ export default function CustomMapWorld({
         onOpenMap();
         return;
       }
-      // Tombol 3D < dan > di Warung Nyak John untuk geser proyek kiri/kanan!
+      // Tombol 3D < dan > di Warung Nyak John untuk geser proyek kiri/kanan + ayunan fleksibel!
       if (name.startsWith('Tombol_Prev_Kopi')) {
         e.stopPropagation();
+        prevSwingRef.current.vel = -8.5;
         setWarungProjIdx((i) => (i - 1 + PROJECTS.length) % PROJECTS.length);
         return;
       }
       if (name.startsWith('Tombol_Next_Kopi')) {
         e.stopPropagation();
+        nextSwingRef.current.vel = -8.5;
         setWarungProjIdx((i) => (i + 1) % PROJECTS.length);
+        return;
+      }
+      // Klik papan Mading MAP sendiri tidak keluar dari Mading (harus klik di luar Mading)
+      if (
+        hikerPosRef?.current?.focusCam &&
+        !hikerPosRef.current.isSitting &&
+        /mading|peta3d|poster|map_porto/i.test(name)
+      ) {
+        e.stopPropagation();
         return;
       }
       // Klik Dinding_Belakang Warung (layar proyek) langsung buka link web/proyek yang sedang tampil!
@@ -1307,12 +1349,17 @@ export default function CustomMapWorld({
       curr = curr.parent;
     }
 
-    // Jika sedang zoom-in di Warung dan user klik area luar/map, langsung keluar & mundur rapi ke belakang bangku!
-    if (hikerPosRef?.current?.focusCam && hikerPosRef.current.isSitting) {
-      hikerPosRef.current.isSitting = false;
-      hikerPosRef.current.focusCam = null;
-      hikerPosRef.current.z = Math.max(hikerPosRef.current.z, -13.45);
-      onSelectProject(null);
+    // Jika sedang zoom-in di Warung atau Mading dan user klik area luar (tanah/pohon/dll), langsung keluar rapi!
+    if (hikerPosRef?.current?.focusCam) {
+      if (hikerPosRef.current.isSitting) {
+        hikerPosRef.current.isSitting = false;
+        hikerPosRef.current.focusCam = null;
+        hikerPosRef.current.z = Math.max(hikerPosRef.current.z, -13.45);
+        onSelectProject(null);
+      } else {
+        hikerPosRef.current.focusCam = null;
+        if (onCloseMap) onCloseMap();
+      }
     }
   };
 

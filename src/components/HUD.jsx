@@ -91,21 +91,7 @@ export default function HUD({
 
   return (
     <>
-      {/* MODE LIHAT MADING 3D: tanpa tombol exit, cukup klik layar mana saja untuk langsung keluar! */}
-      {showMap && (
-        <div
-          onClick={() => {
-            if (hikerPosRef?.current) hikerPosRef.current.focusCam = null;
-            onCloseMap();
-          }}
-          style={{
-            position: 'fixed',
-            inset: 0,
-            zIndex: 40,
-            cursor: 'pointer',
-          }}
-        />
-      )}
+      {/* MODE LIHAT MADING 3D: tanpa overlay penuh, sehingga cursor biasa saat di atas Mading dan hanya keluar saat klik di luar Mading (tanah/langit) atau tekan Esc! */}
 
       {/* MODAL DETAIL PENGALAMAN (POS 1) */}
       {selectedExperience && (

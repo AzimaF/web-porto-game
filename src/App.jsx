@@ -60,6 +60,18 @@ export default function App() {
           toneMappingExposure: 1.08,
         }}
         camera={{ fov: 50, near: 0.1, far: 460, position: [0, 5.4, 77] }}
+        onPointerMissed={() => {
+          if (hikerPosRef?.current?.focusCam) {
+            if (hikerPosRef.current.isSitting) {
+              hikerPosRef.current.z = Math.max(hikerPosRef.current.z, -13.45);
+              hikerPosRef.current.isSitting = false;
+              setSelectedProject(null);
+            } else {
+              setShowMap(false);
+            }
+            hikerPosRef.current.focusCam = null;
+          }
+        }}
       >
         <Suspense fallback={null}>
           {/* Langit, HDRI, Awan, Lautan Awan, Hujan 3D & Petir */}
@@ -77,6 +89,7 @@ export default function App() {
             onSelectExperience={(exp) => setSelectedExperience(exp)}
             onSelectProject={(proj) => setSelectedProject(proj)}
             onOpenMap={() => setShowMap(true)}
+            onCloseMap={() => setShowMap(false)}
             timeOfDay={timeOfDay}
             weather={weather}
           />
